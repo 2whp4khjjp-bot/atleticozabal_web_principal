@@ -1,14 +1,14 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49196403&codcompeticion=49189596&codtemporada=22&CodJornada=1&CDetalle=1",
-  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49196403&codcompeticion=49189596&codjornada=8",
-  "updatedAt": "2026-11-27T23:21:27.042Z",
+  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49196403&codcompeticion=49189596&codjornada=9",
+  "updatedAt": "2026-11-28T17:43:34.058Z",
   "standing": {
     "position": 2,
-    "points": 19,
-    "played": 4,
-    "goalsFor": 51,
-    "goalsAgainst": 6,
-    "round": 8
+    "points": 22,
+    "played": 5,
+    "goalsFor": 59,
+    "goalsAgainst": 7,
+    "round": 9
   },
   "matches": [
     {
@@ -19,11 +19,10 @@
       "away": "C. D. ATLETICO ZABAL",
       "ground": "Jimena De La Frontera - ANDRES SARRIAS (F11-F7) (A)",
       "score": [
-        1,
-        16
+        0,
+        6
       ],
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2694105&cod_acta=2694105",
-      "scoreSource": "classification-inference-single-match"
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2694105&cod_acta=2694105"
     },
     {
       "round": 2,
@@ -102,8 +101,7 @@
         1,
         0
       ],
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2694139&cod_acta=2694139",
-      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49189596&CodGrupo=49196403&CodTemporada=22&cod_agrupacion=1&CodJornada=7&Sch_Codigo_Delegacion=3&Sch_Tipo_Juego=1"
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2694139&cod_acta=2694139"
     },
     {
       "round": 8,
@@ -124,12 +122,11 @@
       "time": "18:30",
       "home": "C. D. ATLETICO ZABAL",
       "away": "C.D. EPRO CAMPO DE GIBRALTAR",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)",
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)  (A)",
       "score": [
         8,
         1
       ],
-      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49189596&CodGrupo=49196403&CodTemporada=22&cod_agrupacion=1&CodJornada=9&Sch_Codigo_Delegacion=3&Sch_Tipo_Juego=1",
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2694152&cod_acta=2694152"
     },
     {
@@ -156,7 +153,7 @@
       "time": null,
       "home": "C. D. ATLETICO ZABAL",
       "away": "C.D. ATHLETIC CLUB JIMENA",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)  (A)",
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)",
       "score": null
     },
     {
