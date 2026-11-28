@@ -1,14 +1,14 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49288358&codcompeticion=49287953&codtemporada=22&CodJornada=1&CDetalle=1",
-  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288358&codcompeticion=49287953&codjornada=7",
-  "updatedAt": "2026-11-27T23:22:40.730Z",
+  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288358&codcompeticion=49287953&codjornada=8",
+  "updatedAt": "2026-11-28T17:41:36.771Z",
   "standing": {
-    "position": 11,
-    "points": 1,
-    "played": 3,
-    "goalsFor": 20,
-    "goalsAgainst": 34,
-    "round": 7
+    "position": 9,
+    "points": 4,
+    "played": 4,
+    "goalsFor": 27,
+    "goalsAgainst": 35,
+    "round": 8
   },
   "rounds": [
     {
@@ -200,7 +200,7 @@
       "time": "17:00",
       "home": "C. D. ATLETICO ZABAL \"B\"",
       "away": "HISTORICO RECREATIVO LINENSE CLUB DE FÚTBOL \"B\"",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7) (A)",
       "score": [
         7,
         1
@@ -232,7 +232,7 @@
       "time": null,
       "home": "C. D. ATLETICO ZABAL \"B\"",
       "away": "C.D. SALESIANOS ALGECIRAS",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7) (A)",
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": null
     },
     {
