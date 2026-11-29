@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909139&codgrupo=48909177&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909177&codcompeticion=48909139",
-  "updatedAt": "2026-11-28T02:09:59.400Z",
+  "updatedAt": "2026-11-29T16:29:49.305Z",
   "standing": {
     "position": 10,
     "points": 10,
@@ -151,7 +151,7 @@
     {
       "round": 11,
       "date": "2026-11-29",
-      "time": "12:10",
+      "time": "12:35",
       "home": "ATCO. SANLUQUEÑO C.F.",
       "away": "ATLETICO ZABAL",
       "ground": "Sanlúcar de Barrameda - LAS PALMERAS (F11-F7)",
