@@ -2,7 +2,7 @@
   "source": "https://marcadores.rfef.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=33836116&codgrupo=33836120&CodJornada=1",
   "resultsSource": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=33836116&CodGrupo=33836120&CodTemporada=22",
   "classificationSource": "https://marcadores.rfef.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=1&codcompeticion=33836116&codgrupo=33836120",
-  "updatedAt": "2026-11-28T21:25:59.270Z",
+  "updatedAt": "2026-11-29T02:30:14.011Z",
   "standing": {
     "position": 15,
     "points": 2,
@@ -16,7 +16,10 @@
       "home": "Arenas de Armilla Cultura y Deporte CF",
       "away": "Atlético Zabal",
       "ground": "Campo Municipal de Armilla",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "actaUrl": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=70693210&cod_acta=70693210"
     },
     {
@@ -157,7 +160,10 @@
       "home": "Cádiz CF",
       "away": "Atlético Zabal",
       "ground": "Ciudad Deportiva El Rosal - Campo 3 Mirandilla",
-      "score": null,
+      "score": [
+        3,
+        1
+      ],
       "actaUrl": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=70693314&cod_acta=70693314"
     },
     {
