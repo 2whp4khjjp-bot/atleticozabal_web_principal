@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-11-28T13:44:45.306Z",
+  "updatedAt": "2026-11-30T20:29:05.893Z",
   "standing": {
     "position": 7,
     "points": 3,
@@ -147,8 +147,8 @@
     },
     {
       "round": 12,
-      "date": "2026-12-05",
-      "time": null,
+      "date": "2026-12-02",
+      "time": "17:30",
       "home": "C.D. OLIVILLOS 87 \"B\"",
       "away": "ATLETICO ATUNARA C.D. \"A\"",
       "ground": "San Roque - LOS OLIVILLOS (VICENTE BLANCA)(F11, F7)",

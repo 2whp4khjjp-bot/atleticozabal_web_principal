@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-11-30T01:17:29.105Z",
+  "updatedAt": "2026-11-30T20:29:10.553Z",
   "standing": {
     "position": 14,
     "points": 0,
@@ -147,8 +147,8 @@
     },
     {
       "round": 12,
-      "date": "2026-12-05",
-      "time": null,
+      "date": "2026-12-04",
+      "time": "20:00",
       "home": "ATUNARA ATLETICO C.D. \"B\"",
       "away": "C.D. OLIVILLOS 87 \"A\"",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
