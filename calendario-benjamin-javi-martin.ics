@@ -129,13 +129,13 @@ URL:https://www.atleticozabal.com/calendario-benjamin-javi-martin.html
 END:VEVENT
 BEGIN:VEVENT
 UID:zabal-benjamin-javi-martin-10@atleticozabal.com
-DTSTAMP:20261128T020937Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261202T191425Z
+DTSTART;TZID=Europe/Madrid:20261204T170000
+DTEND;TZID=Europe/Madrid:20261204T180000
 SUMMARY:J10 · ATLETICO ZABAL "A" – PEÑA MADRIDISTA LINENSE "B"
 DESCRIPTION:Benjamín · Javi Martin · 4.ª Andaluza Benjamín Cádiz · G
- rupo 4\nJornada 10\nHora pendiente\nCampo: La Línea de La Concepción - V
- IRGEN DEL CARMEN (LA LINEA) (F7)\n\nCreado por Raúl Cote
+ rupo 4\nJornada 10\nHora: 17:00\nCampo: La Línea de La Concepción - VIRG
+ EN DEL CARMEN (LA LINEA) (F7)\n\nCreado por Raúl Cote
 LOCATION:La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)
 URL:https://www.atleticozabal.com/calendario-benjamin-javi-martin.html
 END:VEVENT

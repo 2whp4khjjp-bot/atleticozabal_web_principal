@@ -64,6 +64,12 @@ const ownTeam='ATLETICOZABALA';
    throw new Error('La jornada 2 no corresponde al Benjamín de Javi Martin (Zabal A)');
   await enrichRfafSchedule(page,matches,{base,source:extended});
   await attachRfafActas(page,matches,{base,competition,group});
+  // Preserve the announced kickoff only while RFAF returns the base date without a time.
+  const jornada10 = matches.find(m => m.round === 10 && normal(m.home) === ownTeam && normal(m.away) === "PENAMADRIDISTALINENSEB");
+  if (jornada10?.date === '2026-12-05' && !jornada10.time) {
+   jornada10.date = '2026-12-04';
+   jornada10.time = '17:00';
+  }
   mergeStoredScores(outputPath,matches);
   const data={source:summary,extendedSource:extended,updatedAt:new Date().toISOString(),
     rounds:extracted.rounds,matches};
