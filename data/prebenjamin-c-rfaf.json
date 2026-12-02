@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50318948&codcompeticion=50317849&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-01T05:49:42.447Z",
+  "updatedAt": "2026-12-02T07:27:44.465Z",
   "officialTeam": "C. D. ATLETICO ZABAL \"C\"",
   "competition": "50317849",
   "group": "50318948",
@@ -110,7 +110,7 @@
       "time": "17:30",
       "home": "C. D. ATLETICO ZABAL \"C\"",
       "away": "LOS CORTIJILLOS A.D. \"A\"",
-      "ground": null,
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": [
         1,
         7
