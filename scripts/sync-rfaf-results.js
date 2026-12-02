@@ -3,6 +3,8 @@ const fs = require('node:fs');
 const { chromium } = require('playwright');
 const {readActaDetails}=require('./read-rfaf-acta-score');
 
+const {snapshotRoundResults}=require('./read-rfaf-round-results');
+
 const base = 'https://www.rfaf.es';
 const groups = {
   'alevin-atunara-mariano': {competition:'49608278',group:'49789584',files:['data/alevin-atunara-mariano-rfaf.json']},
@@ -175,36 +177,7 @@ const today = new Intl.DateTimeFormat('sv-SE', {
           await page.waitForLoadState('domcontentloaded', { timeout: 15000 }).catch(() => {});
           await page.waitForTimeout(4000);
 
-          const rows = await page.evaluate(() => {
-            return [...document.querySelectorAll('table tr')].map(row => {
-              const cells = [...row.children]
-                .filter(cell => cell.tagName === 'TD');
-              if (cells.length !== 3) return null;
-              const scoreHeading = cells[1].querySelector('h4,strong');
-              const scoreParts = [...(scoreHeading?.querySelectorAll('.wid2_resultado_cerrada') || [])]
-                .slice(0, 2);
-              const readGoal = part => {
-                // RFAF representa algunos goles con una clase fa-N y deja texto señuelo oculto.
-                const encoded = [...part.querySelectorAll('i')]
-                  .flatMap(icon => [...icon.classList])
-                  .map(name => name.match(/^fa-(\d{1,2})$/))
-                  .find(Boolean);
-                if (encoded) return encoded[1];
-                return (part.innerText || '').match(/\d{1,2}/)?.[0] || '';
-              };
-              const score = scoreParts.length === 2
-                ? readGoal(scoreParts[0]) + ' - ' + readGoal(scoreParts[1])
-                : (scoreHeading?.innerText || '');
-              const actaLink = [...row.querySelectorAll('a')].find(link =>
-                /NFG_CmpPartido/i.test(link.href) || /acta del partido/i.test(link.innerText || ''));
-              return {
-                home: (cells[0].innerText || '').replace(/\s+/g, ' ').trim(),
-                score: score.replace(/\s+/g, ' ').trim(),
-                away: (cells[2].innerText || '').replace(/\s+/g, ' ').trim(),
-                actaUrl: actaLink?.href || null
-              };
-            }).filter(row => row && row.home && row.away);
-          });
+          const rows = await page.evaluate(snapshotRoundResults);
 
           for (const entry of roundMatches) {
             const { match } = entry;

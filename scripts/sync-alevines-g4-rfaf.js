@@ -134,11 +134,11 @@ function preserveKnownScores(matches, previousMatches) {
             // RFAF representa cifras como 10 con iconos fa-1 y fa-0; innerText
             // puede mostrar solo el último dígito. Priorizar siempre el DOM codificado.
             const iconDigits = [...span.querySelectorAll('i')].map(icon =>
-              [...icon.classList].map(name => name.match(/^fa-(\\d)$/)?.[1]).find(v => v !== undefined)
+              [...icon.classList].map(name => name.match(/^fa-(\d)$/)?.[1]).find(v => v !== undefined)
             ).filter(v => v !== undefined);
             if (iconDigits.length) return Number(iconDigits.join(''));
             const visible = (span.innerText || '').trim();
-            return /^\\d{1,2}$/.test(visible) ? Number(visible) : null;
+            return /^\d{1,2}$/.test(visible) ? Number(visible) : null;
           };
           const score = scoreSpans.map(readScore);
           return score.every(value => value !== null) ? score : null;
