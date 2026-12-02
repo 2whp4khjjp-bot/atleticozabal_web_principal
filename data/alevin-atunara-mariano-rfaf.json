@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49789584&codcompeticion=49608278&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-02T07:28:55.932Z",
+  "updatedAt": "2026-12-02T19:22:28.008Z",
   "officialTeam": "ATUNARA ATLETICO C.D. \"B\"",
   "competition": "49608278",
   "group": "49789584",
@@ -68,7 +68,12 @@
       "home": "C.D. GUADIARO \"B\"",
       "away": "ATUNARA ATLETICO C.D. \"B\"",
       "ground": "San Roque - MANOLO MESA CAMPO MUNICIPAL (F11, F7)",
-      "score": null
+      "score": [
+        5,
+        1
+      ],
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2816554&cod_acta=2816554",
+      "scoreSource": "acta: https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2816554&cod_acta=2816554"
     },
     {
       "status": null,
