@@ -1,13 +1,13 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codjornada=8",
-  "updatedAt": "2026-12-02T19:22:40.390Z",
+  "updatedAt": "2026-12-03T11:39:39.005Z",
   "standing": {
-    "position": 2,
+    "position": 3,
     "points": 16,
     "played": 3,
-    "goalsFor": 32,
-    "goalsAgainst": 6,
+    "goalsFor": 34,
+    "goalsAgainst": 10,
     "round": 8
   },
   "rounds": [
@@ -159,13 +159,13 @@
       "time": "18:15",
       "home": "C.D. GUADIARO",
       "away": "ATUNARA ATLETICO C.D.",
-      "ground": "San Roque - MANOLO MESA CAMPO MUNICIPAL (F11, F7)",
+      "ground": "San Roque - MANOLO MESA CAMPO MUNICIPAL (F11, F7) (A)",
       "score": [
         4,
         2
       ],
-      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49287953&CodGrupo=49288292&CodTemporada=22&cod_agrupacion=&CodJornada=6&Sch_Codigo_Delegacion=&Sch_Tipo_Juego=",
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2816555&cod_acta=2816555"
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2816555&cod_acta=2816555",
+      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49287953&CodGrupo=49288292&CodTemporada=22&cod_agrupacion=&CodJornada=6&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
     },
     {
       "round": 7,
@@ -219,7 +219,7 @@
       "time": null,
       "home": "ATUNARA ATLETICO C.D.",
       "away": "C.D. ATHLETIC CLUB JIMENA",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7) (A)",
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": null
     },
     {
