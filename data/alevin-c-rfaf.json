@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-11-30T20:29:23.914Z",
+  "updatedAt": "2026-12-04T23:53:11.012Z",
   "standing": {
     "position": 10,
     "points": 0,
@@ -158,7 +158,8 @@
       "home": "ATLETICO ZABAL \"A\"",
       "away": "A.D. TARAGUILLA",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
-      "score": null
+      "score": null,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2709964&cod_acta=2709964"
     },
     {
       "round": 13,

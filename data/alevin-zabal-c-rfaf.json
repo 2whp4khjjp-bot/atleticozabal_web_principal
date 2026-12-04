@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-11-30T20:29:28.219Z",
+  "updatedAt": "2026-12-04T23:53:50.659Z",
   "standing": {
     "position": 6,
     "points": 3,
@@ -157,7 +157,12 @@
       "home": "C.D. JUAN SEBASTIAN ELCANO",
       "away": "ATLETICO ZABAL \"B\"",
       "ground": "Algeciras - JUAN SEBASTIAN ELCANO - PULE (F11-F7)",
-      "score": null
+      "score": [
+        2,
+        4
+      ],
+      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=49286744&CodGrupo=49287025&CodTemporada=22&CodJornada=12&Sch_Codigo_Delegacion=&Sch_Tipo_Juego=",
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2710202&cod_acta=2710202"
     },
     {
       "round": 13,
