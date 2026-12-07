@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50423452&codcompeticion=50321366&codtemporada=22&CodJornada=1&CDetalle=1&cod_agrupacion=12934598",
-  "updatedAt": "2026-11-28T02:09:15.990Z",
+  "updatedAt": "2026-12-07T13:50:07.183Z",
   "officialTeam": "ATLETICO ZABAL \"B\"",
   "competition": "50321366",
   "group": "50423452",
@@ -102,7 +102,7 @@
       "statusSource": null,
       "round": 8,
       "date": "2026-12-12",
-      "time": null,
+      "time": "12:45",
       "home": "C.D. JUVENTUD PALMONES C.F.",
       "away": "ATLETICO ZABAL \"B\"",
       "ground": "Barrios (Los) - POLIDEPORTIVO GABRIEL CLAVIJO GONZÁLEZ JAVI - PALMONES (F11-F7)",

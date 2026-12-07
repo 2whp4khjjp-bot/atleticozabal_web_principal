@@ -48,3 +48,21 @@ test('un marcador nuevo verificado reemplaza el antiguo aunque el anterior tuvie
   assert.deepEqual(fresh.score,[3,3]);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('reconoce el nuevo prefijo federativo sin mezclar los equipos A y B', () => {
+  const { groupTeamName, storedMatchNames } = require('../scripts/sync-new-youth-rfaf');
+  const assert = require('node:assert/strict');
+  const teams = [['a', 'ATLETICO ZABAL "A"'], ['b', 'ATLETICO ZABAL "B"']];
+  const match = { round: 8, home: 'C.D. JUVENTUD PALMONES C.F.', away: 'C. D. ATLÉTICO ZABAL “B”' };
+  for (const key of ['prebenjamin-ab', 'bebe-ab']) {
+    const cfg = { key, teams };
+    assert.equal(groupTeamName('C.D. Atletico Zabal "A"', cfg), teams[0][1]);
+    assert.equal(groupTeamName(match.away, cfg), teams[1][1]);
+    assert.notEqual(groupTeamName(match.away, cfg), teams[0][1]);
+    assert.equal(groupTeamName('C. D. EPRO CAMPO DE GIBRALTAR "B"', cfg),
+      'C. D. EPRO CAMPO DE GIBRALTAR "B"');
+    assert.deepEqual(storedMatchNames(match, cfg), { ...match, away: teams[1][1] });
+    assert.equal(match.away, 'C. D. ATLÉTICO ZABAL “B”');
+  }
+  assert.notEqual(groupTeamName(match.away, {key:'prebenjamin-polo'}), teams[1][1]);
+});
