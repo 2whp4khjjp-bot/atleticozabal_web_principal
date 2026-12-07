@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50423452&codcompeticion=50321366&codtemporada=22&CodJornada=1&CDetalle=1&cod_agrupacion=12934598",
-  "updatedAt": "2026-11-28T02:09:11.150Z",
+  "updatedAt": "2026-12-07T13:54:52.246Z",
   "officialTeam": "ATLETICO ZABAL \"A\"",
   "competition": "50321366",
   "group": "50423452",
@@ -14,7 +14,7 @@
       "time": "16:15",
       "home": "ATLETICO ZABAL \"A\"",
       "away": "ATLETICO ZABAL \"B\"",
-      "ground": null,
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": [
         0,
         0
@@ -30,7 +30,7 @@
       "time": "17:00",
       "home": "PEÑA MADRIDISTA LINENSE",
       "away": "ATLETICO ZABAL \"A\"",
-      "ground": "La Línea de La Concepción - PUYOL",
+      "ground": null,
       "score": [
         0,
         0
@@ -46,7 +46,7 @@
       "time": "17:15",
       "home": "ATLETICO ZABAL \"A\"",
       "away": "HISTORICO RECREATIVO LINENSE CLUB DE FÚTBOL \"A\"",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
+      "ground": null,
       "score": [
         0,
         0
@@ -62,7 +62,7 @@
       "time": "17:00",
       "home": "U.D. LOS BARRIOS",
       "away": "ATLETICO ZABAL \"A\"",
-      "ground": null,
+      "ground": "Barrios (Los) - SAN RAFAEL PVO (F11-F7) (NAT)",
       "score": [
         0,
         0
@@ -99,8 +99,8 @@
         0,
         0
       ],
-      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=50321366&CodGrupo=50423452&CodTemporada=22&cod_agrupacion=12934598&CodJornada=6&Sch_Codigo_Delegacion=3&Sch_Tipo_Juego=2",
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2794268&cod_acta=2794268"
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2794268&cod_acta=2794268",
+      "scoreSource": "acta: https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2794268&cod_acta=2794268"
     },
     {
       "status": null,
@@ -110,13 +110,13 @@
       "time": "17:30",
       "home": "ATLETICO ZABAL \"A\"",
       "away": "C.D. JUVENTUD PALMONES C.F.",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
+      "ground": null,
       "score": [
         0,
         0
       ],
-      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=50321366&CodGrupo=50423452&CodTemporada=22&cod_agrupacion=12934598&CodJornada=7&Sch_Codigo_Delegacion=3&Sch_Tipo_Juego=2",
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2794275&cod_acta=2794275"
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2794275&cod_acta=2794275",
+      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=50321366&CodGrupo=50423452&CodTemporada=22&cod_agrupacion=12934598&CodJornada=7&Sch_Codigo_Delegacion=3&Sch_Tipo_Juego=2"
     },
     {
       "status": null,
@@ -136,7 +136,7 @@
       "date": "2026-12-19",
       "time": null,
       "home": "ATLETICO ZABAL \"A\"",
-      "away": "PUENTE MAYORGA RVO.",
+      "away": "C. D. RVO. PUENTE MAYORGA C.F.",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": null
     },
@@ -256,7 +256,7 @@
       "round": 22,
       "date": "2027-05-01",
       "time": null,
-      "home": "PUENTE MAYORGA RVO.",
+      "home": "C. D. RVO. PUENTE MAYORGA C.F.",
       "away": "ATLETICO ZABAL \"A\"",
       "ground": null,
       "score": null
