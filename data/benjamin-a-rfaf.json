@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909542&codgrupo=48909586&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909586&codcompeticion=48909542",
-  "updatedAt": "2026-12-06T17:54:45.327Z",
+  "updatedAt": "2026-12-07T20:59:34.601Z",
   "standing": null,
   "matches": [
     {
@@ -184,7 +184,7 @@
     {
       "round": 14,
       "date": "2026-12-12",
-      "time": null,
+      "time": "13:15",
       "home": "C. D. ATLETICO ZABAL",
       "away": "A.D. A.P.A. SANCTI PETRI FÚTBOL CHICLANA C.F.",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",

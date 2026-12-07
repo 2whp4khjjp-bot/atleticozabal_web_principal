@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-12-05T14:44:04.638Z",
+  "updatedAt": "2026-12-07T20:59:16.753Z",
   "standing": {
     "position": 10,
     "points": 0,
@@ -167,8 +167,8 @@
     },
     {
       "round": 13,
-      "date": "2026-12-12",
-      "time": null,
+      "date": "2026-12-11",
+      "time": "17:00",
       "home": "A.D. LOS CORTIJILLOS",
       "away": "ATLETICO ZABAL \"A\"",
       "ground": "Barrios (Los) - ANTONIO GAVIRA - LOS CORTIJILLOS (F11-F7)",
