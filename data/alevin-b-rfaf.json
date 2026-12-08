@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909139&codgrupo=48909177&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909177&codcompeticion=48909139",
-  "updatedAt": "2026-12-05T22:02:26.885Z",
+  "updatedAt": "2026-12-08T19:43:32.339Z",
   "standing": {
     "position": 6,
     "points": 0,
@@ -180,8 +180,8 @@
     },
     {
       "round": 13,
-      "date": "2026-12-12",
-      "time": null,
+      "date": "2026-12-13",
+      "time": "13:15",
       "home": "CADIZ C.F., S.A.D.",
       "away": "ATLETICO ZABAL",
       "ground": "Puerto Real - PROVINCIA DE CADIZ (EL ROSAL Nº 2)",

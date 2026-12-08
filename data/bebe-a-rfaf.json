@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50423452&codcompeticion=50321366&codtemporada=22&CodJornada=1&CDetalle=1&cod_agrupacion=12934598",
-  "updatedAt": "2026-12-08T04:28:22.591Z",
+  "updatedAt": "2026-12-08T19:43:45.704Z",
   "officialTeam": "ATLETICO ZABAL \"A\"",
   "competition": "50321366",
   "group": "50423452",
@@ -122,11 +122,11 @@
       "status": null,
       "statusSource": null,
       "round": 8,
-      "date": "2026-12-12",
-      "time": null,
+      "date": "2026-12-11",
+      "time": "17:00",
       "home": "C.D. EPRO CAMPO DE GIBRALTAR \"B\"",
       "away": "ATLETICO ZABAL \"A\"",
-      "ground": "La Línea de La Concepción - Miguel Ángel Izaguirre",
+      "ground": "La Línea de La Concepción - PUYOL",
       "score": null
     },
     {

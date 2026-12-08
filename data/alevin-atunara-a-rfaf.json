@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49286942&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-12-02T19:22:34.217Z",
+  "updatedAt": "2026-12-08T19:43:20.129Z",
   "standing": {
     "position": 7,
     "points": 3,
@@ -161,8 +161,8 @@
     },
     {
       "round": 13,
-      "date": "2026-12-12",
-      "time": null,
+      "date": "2026-12-11",
+      "time": "17:00",
       "home": "ATLETICO ATUNARA C.D. \"A\"",
       "away": "C.D. JUVENTUD PALMONES C.F.",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)",
