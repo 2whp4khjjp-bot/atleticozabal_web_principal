@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909542&codgrupo=48909586&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909586&codcompeticion=48909542",
-  "updatedAt": "2026-12-08T21:24:06.349Z",
+  "updatedAt": "2026-12-08T22:18:37.175Z",
   "standing": null,
   "matches": [
     {
@@ -179,8 +179,12 @@
       "home": "C.D. ESTRELLA PORTUENSE F.C.",
       "away": "C. D. ATLETICO ZABAL",
       "ground": "Puerto De Santa María (El) - EL JUNCAL CAMPO MPAL (F11-F7)",
-      "score": null,
-      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2663810&cod_acta=2663810"
+      "score": [
+        3,
+        2
+      ],
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2663810&cod_acta=2663810",
+      "scoreSource": "jornada: https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=48909542&CodGrupo=48909586&CodTemporada=22&CodJornada=13&Sch_Codigo_Delegacion=&Sch_Tipo_Juego="
     },
     {
       "round": 14,
