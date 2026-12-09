@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50319316&codcompeticion=50317849&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-08T21:41:36.605Z",
+  "updatedAt": "2026-12-09T01:21:30.981Z",
   "officialTeam": "ATLETICO ZABAL \"A\"",
   "competition": "50317849",
   "group": "50319316",
@@ -78,7 +78,7 @@
       "time": "17:00",
       "home": "ATLETICO ZABAL \"A\"",
       "away": "NARANJITOS-82 C.F.",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
+      "ground": null,
       "score": [
         8,
         0
