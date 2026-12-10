@@ -2,6 +2,7 @@
 // No usa cuentas, cookies persistentes ni datos privados.
 const fs = require('node:fs');
 const { chromium } = require('playwright');
+const { reconcileFixture } = require('./reconcile-juvenil-dh');
 
 const base = 'https://marcadores.rfef.es';
 const competition = '33836116';
@@ -77,17 +78,7 @@ function clean(value) {
         continue;
       }
       freshMatches++;
-      // Si se contrastó el acta oficial, conservar ese marcador frente a una
-      // vista de jornada que publique un resultado distinto o desactualizado.
-      const verifiedActa = previousByRound.get(round);
-      if (verifiedActa?.date === match.date &&
-        Array.isArray(verifiedActa.score) && verifiedActa.score.length === 2 &&
-        /acta RFEF .* verificada/i.test(verifiedActa.scoreSource || '')) {
-        match.score = verifiedActa.score;
-        match.scoreSource = verifiedActa.scoreSource;
-        match.actaUrl = verifiedActa.actaUrl || match.actaUrl;
-      }
-      matches.push({ round, ...match });
+      matches.push({ round, ...reconcileFixture(match, previousByRound.get(round)) });
     }
     if (freshMatches < 2 || matches.length !== 34 ||
       !/Arenas de Armilla/i.test(matches[0].home) ||
