@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:53:46.905Z",
+  "updatedAt": "2026-12-11T02:20:28.130Z",
   "competitions": {
     "senior": [
       {
@@ -309,11 +309,11 @@
     ],
     "cadete-femenino": [
       {
-        "team": "C.D. GRUPO EMPRESA BAZAN C.F.",
+        "team": "C. D. ATLETICO ZABAL",
         "position": 1
       },
       {
-        "team": "C. D. ATLETICO ZABAL",
+        "team": "C.D. GRUPO EMPRESA BAZAN C.F.",
         "position": 2
       },
       {
@@ -341,19 +341,19 @@
         "position": 8
       },
       {
-        "team": "C. D. RVO. PUENTE MAYORGA C.F.",
+        "team": "C.D. SPORTING PUERTORREALEÑA",
         "position": 9
       },
       {
-        "team": "C.D. VEJER BPIE",
+        "team": "C. D. RVO. PUENTE MAYORGA C.F.",
         "position": 10
       },
       {
-        "team": "C.D. LA SALLE",
+        "team": "C.D. VEJER BPIE",
         "position": 11
       },
       {
-        "team": "C.D. SPORTING PUERTORREALEÑA",
+        "team": "C.D. LA SALLE",
         "position": 12
       },
       {
@@ -717,11 +717,11 @@
         "position": 13
       },
       {
-        "team": "C.D. SAN BERNARDO",
+        "team": "C.D. ISLA DE LEON FUTBOL BASE",
         "position": 14
       },
       {
-        "team": "C.D. ISLA DE LEON FUTBOL BASE",
+        "team": "C.D. SAN BERNARDO",
         "position": 15
       },
       {
