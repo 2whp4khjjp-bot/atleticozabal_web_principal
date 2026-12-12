@@ -1,14 +1,14 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49227064&codcompeticion=49223072&codtemporada=22&CodJornada=1&CDetalle=1",
-  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49227064&codcompeticion=49223072&codjornada=9",
-  "updatedAt": "2026-12-11T02:52:57.658Z",
+  "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49227064&codcompeticion=49223072&codjornada=10",
+  "updatedAt": "2026-12-12T02:49:39.453Z",
   "standing": {
     "position": 9,
     "points": 5,
     "played": 4,
     "goalsFor": 7,
     "goalsAgainst": 28,
-    "round": 9
+    "round": 10
   },
   "rounds": [
     {
