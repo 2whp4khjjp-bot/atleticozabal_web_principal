@@ -1,13 +1,13 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49288358&codcompeticion=49287953&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288358&codcompeticion=49287953&codjornada=9",
-  "updatedAt": "2026-12-12T02:40:59.820Z",
+  "updatedAt": "2026-12-13T01:23:28.426Z",
   "standing": {
     "position": 8,
-    "points": 4,
+    "points": 7,
     "played": 4,
-    "goalsFor": 27,
-    "goalsAgainst": 35,
+    "goalsFor": 33,
+    "goalsAgainst": 37,
     "round": 9
   },
   "rounds": [
@@ -212,8 +212,9 @@
       "time": "11:30",
       "home": "ANDALUCIA C.M. C.D.",
       "away": "C. D. ATLETICO ZABAL \"B\"",
-      "ground": "Algeciras - Sergio Martín",
-      "score": null
+      "ground": "Algeciras - Sergio Martín (A)",
+      "score": null,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2701343&cod_acta=2701343"
     },
     {
       "round": 10,
@@ -239,7 +240,7 @@
       "time": null,
       "home": "C.D. TARIFA FUTBOL ACADEMY",
       "away": "C. D. ATLETICO ZABAL \"B\"",
-      "ground": "Tarifa - PARQUE FERIA  (A)",
+      "ground": "Tarifa - PARQUE FERIA",
       "score": null
     },
     {
