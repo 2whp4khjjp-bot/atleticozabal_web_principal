@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50210111&codcompeticion=50209510&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-11T07:38:20.233Z",
+  "updatedAt": "2026-12-13T01:43:02.079Z",
   "officialTeam": "C. D. ATLETICO ZABAL",
   "competition": "50209510",
   "group": "50210111",
@@ -14,7 +14,7 @@
       "time": "17:00",
       "home": "C. D. ATLETICO ZABAL",
       "away": "NARANJITOS-82 C.F.",
-      "ground": null,
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": [
         7,
         1
@@ -46,7 +46,7 @@
       "time": "09:30",
       "home": "C. D. ATLETICO ZABAL",
       "away": "C.D. JUVENTUD PALMONES C.F.",
-      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
+      "ground": null,
       "score": [
         1,
         3
@@ -95,7 +95,12 @@
       "home": "GUADIARO C.D.",
       "away": "C. D. ATLETICO ZABAL",
       "ground": "San Roque - SAN ENRIQUE",
-      "score": null
+      "score": [
+        1,
+        7
+      ],
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2782305&cod_acta=2782305",
+      "scoreSource": "acta: https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2782305&cod_acta=2782305"
     },
     {
       "status": null,
@@ -127,7 +132,7 @@
       "time": null,
       "home": "C. D. ATLETICO ZABAL",
       "away": "C.D. S.M. MIRADOR",
-      "ground": null,
+      "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
       "score": null
     },
     {
