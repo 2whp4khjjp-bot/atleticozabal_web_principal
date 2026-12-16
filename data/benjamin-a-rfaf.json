@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909542&codgrupo=48909586&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909586&codcompeticion=48909542",
-  "updatedAt": "2026-12-13T01:12:28.621Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": null,
   "matches": [
     {
@@ -199,11 +199,15 @@
     {
       "round": 15,
       "date": "2026-12-19",
-      "time": null,
+      "time": "16:00",
       "home": "C.D. AD PUEBLO NUEVO LA GRANJA",
       "away": "C. D. ATLETICO ZABAL",
-      "ground": "Jerez De La Frontera - LA GRANJA CENTRO DE DEPORTES (F7, 1)",
-      "score": null
+      "ground": "Jerez De La Frontera - LA GRANJA CENTRO DE DEPORTES (F7, 2)",
+      "score": null,
+      "officialMatchId": 2663825,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2663825&cod_acta=2663825",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "round": 16,
@@ -340,5 +344,12 @@
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7) (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

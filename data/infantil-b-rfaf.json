@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49227064&codcompeticion=49223072&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49227064&codcompeticion=49223072&codjornada=10",
-  "updatedAt": "2026-12-13T01:33:18.960Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": {
     "position": 9,
     "points": 5,
@@ -220,11 +220,15 @@
     {
       "round": 11,
       "date": "2026-12-19",
-      "time": null,
+      "time": "18:45",
       "home": "C. D. RVO. PUENTE MAYORGA C.F.",
       "away": "C. D. ATLETICO ZABAL",
       "ground": "San Roque - MANUEL MATEO (F11, F7)",
-      "score": null
+      "score": null,
+      "officialMatchId": 2696455,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2696455&cod_acta=2696455",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "round": 12,
@@ -316,5 +320,12 @@
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)  (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

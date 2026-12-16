@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50319316&codcompeticion=50317849&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-13T01:44:28.690Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "officialTeam": "ATLETICO ZABAL \"B\"",
   "competition": "50317849",
   "group": "50319316",
@@ -118,12 +118,16 @@
       "status": null,
       "statusSource": null,
       "round": 9,
-      "date": "2026-12-19",
-      "time": null,
+      "date": "2026-12-18",
+      "time": "17:00",
       "home": "ATLETICO ZABAL \"B\"",
       "away": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
-      "score": null
+      "score": null,
+      "officialMatchId": 2787423,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2787423&cod_acta=2787423",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "status": null,
@@ -301,5 +305,12 @@
       "ground": null,
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

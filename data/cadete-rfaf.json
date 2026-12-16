@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=48909282&codgrupo=48909312&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48909312&codcompeticion=48909282",
-  "updatedAt": "2026-12-13T01:36:26.821Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": {
     "position": 1,
     "points": 24,
@@ -189,12 +189,16 @@
     },
     {
       "round": 14,
-      "date": "2026-12-19",
-      "time": null,
+      "date": "2026-12-18",
+      "time": "20:00",
       "home": "C. D. ATLETICO ZABAL",
       "away": "MONITORES FUTBOL DE ALGECIRAS",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)",
-      "score": null
+      "score": null,
+      "officialMatchId": 2651008,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2651008&cod_acta=2651008",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "round": 15,
@@ -340,5 +344,12 @@
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)  (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

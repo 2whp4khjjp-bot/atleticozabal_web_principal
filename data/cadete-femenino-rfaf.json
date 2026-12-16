@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49660937&codcompeticion=49660873&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49660937&codcompeticion=49660873&codjornada=9",
-  "updatedAt": "2026-12-12T02:48:56.869Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": {
     "position": 1,
     "points": 3,
@@ -225,11 +225,15 @@
     {
       "round": 10,
       "date": "2026-12-19",
-      "time": null,
+      "time": "17:30",
       "home": "C.D. LA SALLE",
       "away": "C. D. ATLETICO ZABAL",
       "ground": "Puerto Real - VIRGEN DEL CARMEN",
-      "score": null
+      "score": null,
+      "officialMatchId": 2738302,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2738302&cod_acta=2738302",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "round": 11,
@@ -366,5 +370,12 @@
       "ground": "San Roque - MANUEL MATEO (F11, F7) (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

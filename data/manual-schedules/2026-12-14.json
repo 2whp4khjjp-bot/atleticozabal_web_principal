@@ -1,0 +1,35 @@
+{
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "timezone": "Europe/Madrid",
+  "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+  "sources": [
+    { "club": "C. D. ATLETICO ZABAL", "printedAt": "2026-12-16T14:06:14+01:00", "sha256": "952e6fdabe3779c327c73fde557b9f38380a7b31b0407992754277cb20d81c15" },
+    { "club": "ATUNARA ATLETICO C.D.", "printedAt": "2026-12-16T14:07:30+01:00", "sha256": "e7258464090b9571cbca4c97dae08c54bbb02cd1a27f9b9c25ac970482693933" }
+  ],
+  "fixtures": [
+    { "id": 2787236, "teams": ["prebenjamin-c"], "round": 8, "date": "2026-12-14", "time": "17:00", "home": "C.D. JUVENTUD PALMONES C.F.", "away": "C. D. ATLETICO ZABAL \"C\"", "ground": "Barrios (Los) - POLIDEPORTIVO GABRIEL CLAVIJO GONZÁLEZ JAVI - PALMONES (F11-F7)", "referee": "ZEKRAOUI, RADOUAN", "score": [2, 2] },
+    { "id": 2651008, "teams": ["cadete"], "round": 14, "date": "2026-12-18", "time": "20:00", "home": "C. D. ATLETICO ZABAL", "away": "MONITORES FUTBOL DE ALGECIRAS", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)" },
+    { "id": 2650048, "teams": ["alevin-a"], "round": 14, "date": "2026-12-18", "time": "18:30", "home": "C. D. ATLETICO ZABAL", "away": "MONITORES FUTBOL DE ALGECIRAS", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2709979, "teams": ["alevin-c", "alevin-atunara-a"], "round": 14, "date": "2026-12-18", "time": "18:30", "home": "C. D. ATLETICO ZABAL \"A\"", "away": "ATLETICO ATUNARA C.D. \"A\"", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)", "referee": "URENDA VARGAS, JOSE ANDRES" },
+    { "id": 2701221, "teams": ["benjamin-b"], "round": 10, "date": "2026-12-18", "time": "17:30", "home": "C.D. ATHLETIC CLUB JIMENA", "away": "C. D. ATLETICO ZABAL \"A\"", "ground": "Jimena De La Frontera - JORGE ROCHA" },
+    { "id": 2769015, "teams": ["benjamin-javi-martin"], "round": 12, "date": "2026-12-18", "time": "18:15", "home": "C. D. ATLETICO ZABAL \"A\"", "away": "PEÑA MADRIDISTA LINENSE \"C\"", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)", "referee": "REYES DELGADO, MARIANO" },
+    { "id": 2782310, "teams": ["prebenjamin-polo"], "round": 7, "date": "2026-12-18", "time": "17:00", "home": "C. D. ATLETICO ZABAL", "away": "C.D. JUAN SEBASTIAN ELCANO", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2787243, "teams": ["prebenjamin-c"], "round": 9, "date": "2026-12-18", "time": "18:15", "home": "C. D. ATLETICO ZABAL \"C\"", "away": "C.D. RACING DEPORTIVO ALGECIRAS", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2787423, "teams": ["prebenjamin-b"], "round": 9, "date": "2026-12-18", "time": "17:00", "home": "C. D. ATLETICO ZABAL \"B\"", "away": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2794289, "teams": ["bebe-b"], "round": 9, "date": "2026-12-18", "time": "17:15", "home": "C. D. ATLETICO ZABAL \"B\"", "away": "C.D. EPRO CAMPO DE GIBRALTAR \"B\"", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2794290, "teams": ["bebe-a"], "round": 9, "date": "2026-12-18", "time": "17:15", "home": "C. D. ATLETICO ZABAL \"A\"", "away": "C. D. RVO. PUENTE MAYORGA C.F.", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2641752, "teams": ["senior"], "round": 13, "date": "2026-12-19", "time": "16:00", "home": "C. D. ATLETICO ZABAL", "away": "C.D. BALON LINENSE C.F.", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)" },
+    { "id": 2694165, "teams": ["cadete-b"], "round": 11, "date": "2026-12-19", "time": "10:00", "home": "C. D. ATLETICO ZABAL", "away": "A.D. TARAGUILLA", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)" },
+    { "id": 2696455, "teams": ["infantil-b"], "round": 11, "date": "2026-12-19", "time": "18:45", "home": "C. D. RVO. PUENTE MAYORGA C.F.", "away": "C. D. ATLETICO ZABAL", "ground": "San Roque - MANUEL MATEO (F11, F7)" },
+    { "id": 2710219, "teams": ["alevin-zabal-c", "alevin-atunara-b"], "round": 14, "date": "2026-12-19", "time": "12:00", "home": "ATUNARA ATLETICO C.D. \"B\"", "away": "C. D. ATLETICO ZABAL \"B\"", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2663825, "teams": ["benjamin-a"], "round": 15, "date": "2026-12-19", "time": "16:00", "home": "C.D. AD PUEBLO NUEVO LA GRANJA", "away": "C. D. ATLETICO ZABAL", "ground": "Jerez De La Frontera - LA GRANJA CENTRO DE DEPORTES (F7, 2)" },
+    { "id": 2701349, "teams": ["benjamin-sebas"], "round": 10, "date": "2026-12-19", "time": "12:00", "home": "C. D. ATLETICO ZABAL \"B\"", "away": "C.D. A.D. SAN GARCIA", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)" },
+    { "id": 2738302, "teams": ["cadete-femenino"], "round": 10, "date": "2026-12-19", "time": "17:30", "home": "C.D. LA SALLE", "away": "C. D. ATLETICO ZABAL", "ground": "Puerto Real - VIRGEN DEL CARMEN" },
+    { "id": 2691258, "teams": ["juvenil-b"], "round": 12, "date": "2026-12-20", "time": "12:00", "home": "PEÑA MADRIDISTA LINENSE \"B\"", "away": "C. D. ATLETICO ZABAL", "ground": "La Línea de La Concepción - PUYOL" },
+    { "id": 2672108, "teams": ["infantil-a", "alevin-b"], "round": 14, "date": "2026-12-20", "time": "14:00", "home": "C. D. ATLETICO ZABAL", "away": "A.D. A.P.A. SANCTI PETRI FÚTBOL CHICLANA C.F.", "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA)" },
+    { "id": 2749786, "teams": ["alevin-atunara-mariano"], "round": 9, "date": "2026-12-16", "time": "19:15", "home": "C. D. RVO. PUENTE MAYORGA C.F. \"A\"", "away": "ATUNARA ATLETICO C.D. \"B\"", "ground": "San Roque - MANUEL MATEO (F11, F7)", "referee": "BEN ALI AISSAOUI, SAMIR DRISS" },
+    { "id": 2749685, "teams": ["alevin-atunara-4a"], "round": 8, "date": "2026-12-18", "time": "17:00", "home": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"", "away": "ATUNARA ATLETICO C.D. \"A\"", "ground": "La Línea de La Concepción - Miguel Ángel Izaguirre", "referee": "ARAUJO MARTIN, PABLO" },
+    { "id": 2701220, "teams": ["benjamin-angel"], "round": 10, "date": "2026-12-18", "time": "18:00", "home": "C.D. OLIVILLOS 87", "away": "ATUNARA ATLETICO C.D.", "ground": "San Roque - LOS OLIVILLOS (VICENTE BLANCA)(F11, F7)", "referee": "MARTIN QUIÑONES, IVAN" }
+  ]
+}

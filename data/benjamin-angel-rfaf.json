@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codjornada=9",
-  "updatedAt": "2026-12-13T01:13:20.631Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": {
     "position": 3,
     "points": 19,
@@ -211,12 +211,17 @@
     },
     {
       "round": 10,
-      "date": "2026-12-19",
-      "time": null,
+      "date": "2026-12-18",
+      "time": "18:00",
       "home": "C.D. OLIVILLOS 87",
       "away": "ATUNARA ATLETICO C.D.",
       "ground": "San Roque - LOS OLIVILLOS (VICENTE BLANCA)(F11, F7)",
-      "score": null
+      "score": null,
+      "officialMatchId": 2701220,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2701220&cod_acta=2701220",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
+      "referee": "MARTIN QUIÑONES, IVAN"
     },
     {
       "round": 11,
@@ -317,5 +322,12 @@
       "ground": "Jimena De La Frontera - JORGE ROCHA (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }

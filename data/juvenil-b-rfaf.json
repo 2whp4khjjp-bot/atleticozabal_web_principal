@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49151057&codcompeticion=49145109&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49151057&codcompeticion=49145109&codjornada=1",
-  "updatedAt": "2026-12-13T01:35:13.437Z",
+  "updatedAt": "2026-12-16T13:15:02.761Z",
   "standing": {
     "position": 6,
     "points": 3,
@@ -158,11 +158,15 @@
     {
       "round": 12,
       "date": "2026-12-20",
-      "time": null,
+      "time": "12:00",
       "home": "PEÑA MADRIDISTA LINENSE \"B\"",
       "away": "C. D. ATLETICO ZABAL",
       "ground": "La Línea de La Concepción - PUYOL",
-      "score": null
+      "score": null,
+      "officialMatchId": 2691258,
+      "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2691258&cod_acta=2691258",
+      "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
     },
     {
       "round": 13,
@@ -290,5 +294,12 @@
       "ground": "Algeciras - SAN GARCIA (A)",
       "score": null
     }
-  ]
+  ],
+  "scheduleImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos",
+    "manifest": "data/manual-schedules/2026-12-14.json",
+    "importedAt": "2026-12-16T13:15:02.761Z",
+    "weekStart": "2026-12-14",
+    "weekEnd": "2026-12-20"
+  }
 }
