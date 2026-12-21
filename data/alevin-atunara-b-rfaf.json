@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49287025&codcompeticion=49286744&codjornada=1",
-  "updatedAt": "2026-12-16T13:15:02.761Z",
+  "updatedAt": "2026-12-21T06:05:52.354Z",
   "standing": {
     "position": 14,
     "points": 0,
@@ -180,11 +180,16 @@
       "home": "ATUNARA ATLETICO C.D. \"B\"",
       "away": "ATLETICO ZABAL \"B\"",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
-      "score": null,
+      "score": [
+        2,
+        9
+      ],
       "officialMatchId": 2710219,
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2710219&cod_acta=2710219",
       "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
-      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
+      "scoreSource": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+      "scoreVerifiedAt": "2026-12-21T06:05:52.354Z"
     },
     {
       "round": 15,
@@ -328,5 +333,10 @@
     "importedAt": "2026-12-16T13:15:02.761Z",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20"
+  },
+  "resultsImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+    "manifest": "data/manual-results/2026-12-20.json",
+    "importedAt": "2026-12-21T06:05:52.354Z"
   }
 }

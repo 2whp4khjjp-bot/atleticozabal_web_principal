@@ -1,7 +1,7 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codtemporada=22&CodJornada=1&CDetalle=1",
   "classificationSource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=49288292&codcompeticion=49287953&codjornada=1",
-  "updatedAt": "2026-12-16T13:15:02.761Z",
+  "updatedAt": "2026-12-21T06:05:52.354Z",
   "standing": {
     "position": 7,
     "points": 0,
@@ -143,11 +143,16 @@
       "home": "C.D. ATHLETIC CLUB JIMENA",
       "away": "ATLETICO ZABAL \"A\"",
       "ground": "Jimena De La Frontera - JORGE ROCHA",
-      "score": null,
+      "score": [
+        3,
+        4
+      ],
       "officialMatchId": 2701221,
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2701221&cod_acta=2701221",
       "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
-      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
+      "scoreSource": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+      "scoreVerifiedAt": "2026-12-21T06:05:52.354Z"
     },
     {
       "round": 12,
@@ -246,5 +251,10 @@
     "importedAt": "2026-12-16T13:15:02.761Z",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20"
+  },
+  "resultsImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+    "manifest": "data/manual-results/2026-12-20.json",
+    "importedAt": "2026-12-21T06:05:52.354Z"
   }
 }

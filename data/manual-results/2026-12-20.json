@@ -1,0 +1,339 @@
+{
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+  "sources": [
+    {
+      "club": "C. D. ATLETICO ZABAL",
+      "sha256": "1988c7ece09873ee4e63ebb50eec078f6b30143fb4f0f0414de40365d2ebc862"
+    },
+    {
+      "club": "ATUNARA ATLETICO C.D.",
+      "sha256": "b98a74ea354973918c52aa2f8ea79510a954e083783a1d5140c2c218e595bd3d"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": 2787236,
+      "teams": [
+        "prebenjamin-c"
+      ],
+      "round": 8,
+      "date": "2026-12-14",
+      "home": "C.D. JUVENTUD PALMONES C.F.",
+      "away": "C. D. ATLETICO ZABAL \"C\"",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": 2651008,
+      "teams": [
+        "cadete"
+      ],
+      "round": 14,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "MONITORES FUTBOL DE ALGECIRAS",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": 2650048,
+      "teams": [
+        "alevin-a"
+      ],
+      "round": 14,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "MONITORES FUTBOL DE ALGECIRAS",
+      "score": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": 2709979,
+      "teams": [
+        "alevin-c",
+        "alevin-atunara-a"
+      ],
+      "round": 14,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"A\"",
+      "away": "ATLETICO ATUNARA C.D. \"A\"",
+      "score": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": 2701221,
+      "teams": [
+        "benjamin-b"
+      ],
+      "round": 10,
+      "date": "2026-12-18",
+      "home": "C.D. ATHLETIC CLUB JIMENA",
+      "away": "C. D. ATLETICO ZABAL \"A\"",
+      "score": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": 2769015,
+      "teams": [
+        "benjamin-javi-martin"
+      ],
+      "round": 12,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"A\"",
+      "away": "PEÑA MADRIDISTA LINENSE \"C\"",
+      "score": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": 2782310,
+      "teams": [
+        "prebenjamin-polo"
+      ],
+      "round": 7,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "C.D. JUAN SEBASTIAN ELCANO",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": 2787243,
+      "teams": [
+        "prebenjamin-c"
+      ],
+      "round": 9,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"C\"",
+      "away": "C.D. RACING DEPORTIVO ALGECIRAS",
+      "score": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": 2787423,
+      "teams": [
+        "prebenjamin-b"
+      ],
+      "round": 9,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"B\"",
+      "away": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"",
+      "score": [
+        10,
+        0
+      ]
+    },
+    {
+      "id": 2794289,
+      "teams": [
+        "bebe-b"
+      ],
+      "round": 9,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"B\"",
+      "away": "C.D. EPRO CAMPO DE GIBRALTAR \"B\"",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2794290,
+      "teams": [
+        "bebe-a"
+      ],
+      "round": 9,
+      "date": "2026-12-18",
+      "home": "C. D. ATLETICO ZABAL \"A\"",
+      "away": "C. D. RVO. PUENTE MAYORGA C.F.",
+      "score": null
+    },
+    {
+      "id": 2641752,
+      "teams": [
+        "senior"
+      ],
+      "round": 13,
+      "date": "2026-12-19",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "C.D. BALON LINENSE C.F.",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": 2694165,
+      "teams": [
+        "cadete-b"
+      ],
+      "round": 11,
+      "date": "2026-12-19",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "A.D. TARAGUILLA",
+      "score": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": 2696455,
+      "teams": [
+        "infantil-b"
+      ],
+      "round": 11,
+      "date": "2026-12-19",
+      "home": "C. D. RVO. PUENTE MAYORGA C.F.",
+      "away": "C. D. ATLETICO ZABAL",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": 2710219,
+      "teams": [
+        "alevin-zabal-c",
+        "alevin-atunara-b"
+      ],
+      "round": 14,
+      "date": "2026-12-19",
+      "home": "ATUNARA ATLETICO C.D. \"B\"",
+      "away": "C. D. ATLETICO ZABAL \"B\"",
+      "score": [
+        2,
+        9
+      ]
+    },
+    {
+      "id": 2663825,
+      "teams": [
+        "benjamin-a"
+      ],
+      "round": 15,
+      "date": "2026-12-19",
+      "home": "C.D. AD PUEBLO NUEVO LA GRANJA",
+      "away": "C. D. ATLETICO ZABAL",
+      "score": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": 2701349,
+      "teams": [
+        "benjamin-sebas"
+      ],
+      "round": 10,
+      "date": "2026-12-19",
+      "home": "C. D. ATLETICO ZABAL \"B\"",
+      "away": "C.D. A.D. SAN GARCIA",
+      "score": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": 2738302,
+      "teams": [
+        "cadete-femenino"
+      ],
+      "round": 10,
+      "date": "2026-12-19",
+      "home": "C.D. LA SALLE",
+      "away": "C. D. ATLETICO ZABAL",
+      "score": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": 2691258,
+      "teams": [
+        "juvenil-b"
+      ],
+      "round": 12,
+      "date": "2026-12-20",
+      "home": "PEÑA MADRIDISTA LINENSE \"B\"",
+      "away": "C. D. ATLETICO ZABAL",
+      "score": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": 2672108,
+      "teams": [
+        "infantil-a",
+        "alevin-b"
+      ],
+      "round": 14,
+      "date": "2026-12-20",
+      "home": "C. D. ATLETICO ZABAL",
+      "away": "A.D. A.P.A. SANCTI PETRI FÚTBOL CHICLANA C.F.",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": 2749786,
+      "teams": [
+        "alevin-atunara-mariano"
+      ],
+      "round": 9,
+      "date": "2026-12-16",
+      "home": "C. D. RVO. PUENTE MAYORGA C.F. \"A\"",
+      "away": "ATUNARA ATLETICO C.D. \"B\"",
+      "score": [
+        11,
+        1
+      ]
+    },
+    {
+      "id": 2749685,
+      "teams": [
+        "alevin-atunara-4a"
+      ],
+      "round": 8,
+      "date": "2026-12-18",
+      "home": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"",
+      "away": "ATUNARA ATLETICO C.D. \"A\"",
+      "score": [
+        6,
+        0
+      ]
+    },
+    {
+      "id": 2701220,
+      "teams": [
+        "benjamin-angel"
+      ],
+      "round": 10,
+      "date": "2026-12-18",
+      "home": "C.D. OLIVILLOS 87",
+      "away": "ATUNARA ATLETICO C.D.",
+      "score": [
+        5,
+        2
+      ]
+    }
+  ]
+}

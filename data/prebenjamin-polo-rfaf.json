@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=50210111&codcompeticion=50209510&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-16T13:15:02.761Z",
+  "updatedAt": "2026-12-21T06:05:52.354Z",
   "officialTeam": "C. D. ATLETICO ZABAL",
   "competition": "50209510",
   "group": "50210111",
@@ -111,11 +111,16 @@
       "home": "C. D. ATLETICO ZABAL",
       "away": "C.D. JUAN SEBASTIAN ELCANO",
       "ground": "La Línea de La Concepción - VIRGEN DEL CARMEN (LA LINEA) (F7)",
-      "score": null,
+      "score": [
+        3,
+        1
+      ],
       "officialMatchId": 2782310,
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2782310&cod_acta=2782310",
       "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
-      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z"
+      "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
+      "scoreSource": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+      "scoreVerifiedAt": "2026-12-21T06:05:52.354Z"
     },
     {
       "status": null,
@@ -245,5 +250,10 @@
     "importedAt": "2026-12-16T13:15:02.761Z",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20"
+  },
+  "resultsImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+    "manifest": "data/manual-results/2026-12-20.json",
+    "importedAt": "2026-12-21T06:05:52.354Z"
   }
 }

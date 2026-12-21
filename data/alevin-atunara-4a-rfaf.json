@@ -2,7 +2,7 @@
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49789556&codcompeticion=49608278&codtemporada=22&CodJornada=1&CDetalle=1",
   "summarySource": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=49608278&codgrupo=49789556&CodJornada=1&cod_agrupacion=1",
   "resultsSource": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodTemporada=22&CodGrupo=49789556&CodCompeticion=49608278&CodJornada=1",
-  "updatedAt": "2026-12-16T13:15:02.761Z",
+  "updatedAt": "2026-12-21T06:05:52.354Z",
   "standing": null,
   "matches": [
     {
@@ -109,13 +109,18 @@
       "home": "C.D. EPRO CAMPO DE GIBRALTAR \"A\"",
       "away": "ATUNARA ATLETICO C.D. \"A\"",
       "ground": "La Línea de La Concepción - Miguel Ángel Izaguirre",
-      "score": null,
+      "score": [
+        6,
+        0
+      ],
       "time": "17:00",
       "officialMatchId": 2749685,
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2749685&cod_acta=2749685",
       "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
       "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
-      "referee": "ARAUJO MARTIN, PABLO"
+      "referee": "ARAUJO MARTIN, PABLO",
+      "scoreSource": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+      "scoreVerifiedAt": "2026-12-21T06:05:52.354Z"
     },
     {
       "round": 9,
@@ -204,5 +209,10 @@
     "importedAt": "2026-12-16T13:15:02.761Z",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20"
+  },
+  "resultsImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+    "manifest": "data/manual-results/2026-12-20.json",
+    "importedAt": "2026-12-21T06:05:52.354Z"
   }
 }

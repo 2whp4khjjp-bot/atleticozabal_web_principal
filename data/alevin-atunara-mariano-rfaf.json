@@ -1,6 +1,6 @@
 {
   "source": "https://www.rfaf.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codgrupo=49789584&codcompeticion=49608278&codtemporada=22&CodJornada=1&CDetalle=1",
-  "updatedAt": "2026-12-16T13:15:02.761Z",
+  "updatedAt": "2026-12-21T06:05:52.354Z",
   "officialTeam": "ATUNARA ATLETICO C.D. \"B\"",
   "competition": "49608278",
   "group": "49789584",
@@ -132,12 +132,17 @@
       "home": "C. D. RVO. PUENTE MAYORGA C.F. \"A\"",
       "away": "ATUNARA ATLETICO C.D. \"B\"",
       "ground": "San Roque - MANUEL MATEO (F11, F7)",
-      "score": null,
+      "score": [
+        11,
+        1
+      ],
       "officialMatchId": 2749786,
       "actaUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2749786&cod_acta=2749786",
       "scheduleSource": "RFAF · Listado de Partidos (PDF) · 16-12-2026",
       "scheduleVerifiedAt": "2026-12-16T13:15:02.761Z",
-      "referee": "BEN ALI AISSAOUI, SAMIR DRISS"
+      "referee": "BEN ALI AISSAOUI, SAMIR DRISS",
+      "scoreSource": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+      "scoreVerifiedAt": "2026-12-21T06:05:52.354Z"
     },
     {
       "status": null,
@@ -278,5 +283,10 @@
     "importedAt": "2026-12-16T13:15:02.761Z",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-20"
+  },
+  "resultsImport": {
+    "source": "Real Federación Andaluza de Fútbol · Listado de Partidos · 21-12-2026",
+    "manifest": "data/manual-results/2026-12-20.json",
+    "importedAt": "2026-12-21T06:05:52.354Z"
   }
 }
