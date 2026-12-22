@@ -1,13 +1,6 @@
 name: Sincronizar Sénior · RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/sync-senior-rfaf.js'
-  schedule:
-    - cron: '52 8 * * *'
-    - cron: '52 9 * * *'
-    - cron: '12 18,20,22 * * 0,6'
 permissions:
   contents: write
 concurrency:
