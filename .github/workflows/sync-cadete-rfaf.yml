@@ -1,12 +1,6 @@
 name: Sincronizar Cadete · RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/sync-cadete-rfaf.js'
-  schedule:
-    - cron: '40 8 * * *'
-    - cron: '40 9 * * *'
 permissions:
   contents: write
 concurrency:
