@@ -1,14 +1,6 @@
 name: Sincronizar clasificaciones · Vista TV
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-tv-standings.js'
-      - '.github/workflows/sync-tv-standings.yml'
-  schedule:
-    - cron: '0 8 * * *'
-    - cron: '0 9 * * *'
 permissions:
   contents: write
 concurrency:
