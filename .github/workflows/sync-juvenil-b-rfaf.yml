@@ -1,15 +1,6 @@
 name: Sincronizar Juvenil B · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-juvenil-b-rfaf.js'
-      - 'scripts/render-juvenil-b-ics.js'
-      - 'scripts/validate-juvenil-b.js'
-  schedule:
-    - cron: '48 8 * * *'
-    - cron: '48 9 * * *'
 permissions:
   contents: write
 concurrency:
