@@ -1,95 +1,92 @@
-<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Administración de partidos | Atlético Zabal</title>
-<meta name="robots" content="noindex,nofollow"><link rel="icon" type="image/png" href="assets/escudo-zabal.png">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Administración rápida de partidos · Atlético Zabal</title>
+<link rel="icon" href="assets/escudo-zabal.png" type="image/png"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--blue:#173a6a;--yellow:#f4c800;--line:#cbd8e6;--ink:#15263d}
-*{box-sizing:border-box}body{margin:0;background:#edf4fb;color:var(--ink);font:15px Outfit,Arial,sans-serif}
-header{background:var(--blue);color:white;border-bottom:5px solid var(--yellow);padding:16px max(16px,calc((100vw - 940px)/2))}
-header a{color:white;text-decoration:none;font-weight:800}main{max-width:940px;padding:24px 15px 70px;margin:auto}
-h1{font-size:clamp(28px,5vw,39px);margin:3px 0 7px;letter-spacing:-.04em}p{color:#576c84;line-height:1.55}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0;box-shadow:0 3px 12px #163a5a08}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.wide{grid-column:1/-1}
-label{display:block;color:#506884;font-weight:700;font-size:12px;margin:0 0 5px}
-input,select{width:100%;min-height:42px;border:1px solid #b8c8da;border-radius:8px;padding:9px;color:var(--ink);background:#fff;font:600 14px Outfit,Arial,sans-serif}
-input:focus,select:focus{outline:2px solid #d5a900;outline-offset:1px}
-button{border:0;background:var(--blue);color:white;font:800 14px Outfit;padding:11px 15px;border-radius:9px;cursor:pointer}
-button:disabled{opacity:.55;cursor:not-allowed}.secondary{background:#e8eff7;color:var(--blue)}.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.token{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
-.note{font-size:12px}.status{border-radius:8px;padding:12px 14px;background:#edf4fb;color:#173a6a;font-weight:700;white-space:pre-wrap;margin:12px 0}
-.status.error{background:#fff0ed;color:#9c3129}.status.success{background:#eff8f0;color:#23613b}
-.match-head{font-size:16px;font-weight:800;color:var(--blue);line-height:1.4;padding-bottom:10px}
-.results{display:flex;gap:12px}.results>div{flex:1}
-small{font-size:11px;color:#62758d}.privacy{background:#fff9de;border-left:4px solid var(--yellow);padding:10px 12px;font-size:12px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.results{gap:8px}main{padding-top:16px}}
-</style></head>
-<body><header><a href="proximos-partidos.html">← Atlético Zabal · Partidos</a></header>
-<main><p style="font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:0">Acceso de administración</p>
-<h1>Gestión manual de partidos</h1>
-<p>Selecciona un equipo y su partido. Los cambios se guardan en GitHub y se publican en las tarjetas y calendarios. No modifica los nombres federativos de los equipos.</p>
-<div class="panel">
-<div class="grid">
-<div class="wide"><label for="token">Clave de acceso de GitHub (token de acceso limitado)</label><input id="token" class="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-describedby="security"></div>
-<div class="wide privacy" id="security">La clave se utiliza solo para enviar los cambios directamente a GitHub. No se guarda en el navegador ni en esta web. No compartas la clave por WhatsApp ni por este chat. Usa un token de acceso específico para este repositorio con permiso Contents: Read and write.</div>
-<div><label for="team">Equipo</label><select id="team"><option value="">Selecciona un equipo</option></select></div>
-<div><label for="match">Partido / jornada</label><select id="match" disabled><option value="">Primero elige un equipo</option></select></div>
-</div><div class="toolbar"><button id="load">Cargar partidos</button><button id="clear" class="secondary">Borrar clave de la pantalla</button></div>
-<div id="status" class="status" role="status">Selecciona un equipo y pulsa «Cargar partidos».</div>
-</div>
-<form id="editor" class="panel" hidden>
-<div class="match-head" id="matchHead"></div>
-<div class="grid">
-<div><label for="date">Fecha del partido</label><input id="date" type="date" required></div>
-<div><label for="time">Hora de inicio (vacío = pendiente)</label><input id="time" type="time"></div>
-<div class="wide"><label for="ground">Campo / instalación</label><input id="ground" maxlength="250"></div>
-<div><label for="state">Estado</label><select id="state"><option value="">Programado / finalizado según marcador</option><option value="suspended">Suspendido</option><option value="postponed">Aplazado</option></select></div>
-<div><label for="scoreMode">Resultado</label><select id="scoreMode"><option value="pending">Sin resultado todavía</option><option value="final">Resultado confirmado</option></select></div>
-<div class="wide"><div class="results">
-<div><label for="homeScore">Goles del local</label><input id="homeScore" type="number" min="0" max="99" inputmode="numeric"></div>
-<div><label for="awayScore">Goles del visitante</label><input id="awayScore" type="number" min="0" max="99" inputmode="numeric"></div>
-</div><small>El marcador siempre se introduce en orden LOCAL–VISITANTE.</small></div>
-</div>
-<div class="toolbar"><button id="save" type="submit">Guardar cambios y publicar</button><button id="reset" type="button" class="secondary">Deshacer cambios</button></div>
-<p class="note">Guardado con control de versión: si otra persona modificó el archivo antes, se detiene para evitar sobrescribir sus cambios. Los calendarios ICS se regeneran automáticamente a partir de los nuevos datos.</p>
-</form>
-<p class="note">Administración mediante GitHub. El acceso a esta página no concede permiso de edición: sin una clave autorizada no es posible guardar cambios.</p>
+:root{--blue:#173a6a;--yellow:#f4c800;--ink:#15263d;--muted:#60748a;--line:#cbd8e6}*{box-sizing:border-box}body{margin:0;background:#edf4fb;color:var(--ink);font:15px Outfit,Arial,sans-serif}
+header{background:var(--blue);border-bottom:5px solid var(--yellow);padding:17px max(16px,calc((100vw - 1060px)/2));color:#fff;font-weight:800}header a{color:white;text-decoration:none}
+main{max-width:1060px;margin:auto;padding:21px 14px 90px}h1{font-size:clamp(28px,5vw,39px);letter-spacing:-.04em;margin:4px 0 2px}
+p{color:var(--muted);line-height:1.55}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+button,.btn{border:0;border-radius:8px;padding:10px 14px;background:var(--blue);color:#fff;font:800 13px Outfit;cursor:pointer;text-decoration:none}button:disabled{opacity:.5;cursor:default}.secondary{background:#e2ebf5;color:var(--blue)}
+.panel{border:1px solid var(--line);border-radius:13px;background:#fff;padding:14px 16px;margin:14px 0}label{font-size:12px;font-weight:800;color:var(--muted);display:block;margin-bottom:5px}
+input,select{width:100%;border:1px solid #b6c8da;border-radius:8px;font:700 14px Outfit,Arial,sans-serif;padding:9px;min-height:40px;background:#fff;color:var(--ink)}input:focus,select:focus{outline:2px solid #c6a400}
+.login{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.login>div{flex:1;min-width:210px}
+.note{font-size:12px;margin:5px 0}.week{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 14px}.week>strong{text-align:center;font-size:16px}
+.filters{display:flex;align-items:center;gap:9px;margin:12px 0;flex-wrap:wrap}.filters select{max-width:260px}
+.notice{background:#e7f0fa;border-radius:9px;padding:12px;color:#234669;font-size:13px;font-weight:700}
+.notice.error{background:#fff0ed;color:#9b382c}.notice.success{background:#ebf8ee;color:#26703a}
+.cards{display:grid;gap:12px}.card{background:white;border:1px solid var(--line);border-left:6px solid var(--yellow);border-radius:13px;overflow:hidden}.card.away{border-left-color:var(--blue)}
+.cardmain{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:13px 15px}
+.meta{font-weight:900;color:var(--blue);font-size:13px}.fixture{font-weight:800;font-size:17px;line-height:1.4;margin:5px 0}.small{color:var(--muted);font-size:12px}.right{display:flex;gap:12px;align-items:center;flex-shrink:0}.value{font-weight:900;font-size:20px;color:var(--blue)}
+.edit{border-top:1px solid #e4edf5;background:#f8fbff;padding:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.edit .actions{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.edit .scorefields{display:flex;gap:6px}.edit .scorefields input{min-width:0}
+.counter{font-size:12px;color:#697e94}.empty{padding:24px;text-align:center;background:white;border-radius:12px;color:var(--muted)}
+@media(max-width:650px){.cardmain{align-items:flex-start}.right{flex-direction:column;align-items:flex-end;gap:8px}.fixture{font-size:15px}.value{font-size:18px}.edit{grid-template-columns:repeat(2,minmax(0,1fr))}.week>strong{font-size:13px}}
+</style></head><body><header><a href="proximos-partidos.html">← Atlético Zabal · Partidos de la semana</a></header>
+<main><div class="bar"><div><div style="font-size:11px;font-weight:800;letter-spacing:.1em;color:#56718c">ADMINISTRACIÓN</div><h1>Partidos de la semana</h1><p style="margin-top:0">Edita la hora o el resultado directamente. Los cambios se guardan en la web del club.</p></div><a class="btn secondary" href="admin-partidos-avanzado.html">Edición avanzada ↗</a></div>
+<section class="panel"><div class="login"><div><label for="token">Clave de GitHub · solo para esta pestaña</label><input id="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div><button id="connect" type="button">Entrar / Actualizar</button><button id="logout" type="button" class="secondary">Salir</button></div><p class="note">La clave permanece únicamente durante esta sesión de pestaña (sessionStorage). No se envía al servidor del club ni se guarda de forma permanente. No compartas la clave ni capturas donde se vea.</p><div id="status" class="notice" role="status">Introduce tu clave y pulsa Entrar.</div></section>
+<div class="week"><button id="prev" class="secondary">← Anterior</button><strong id="weekLabel"></strong><button id="next" class="secondary">Siguiente →</button></div>
+<div class="filters"><label for="teamFilter" style="margin:0">Equipo</label><select id="teamFilter"><option value="">Todos los equipos</option></select><span class="counter" id="counter"></span></div>
+<div class="cards" id="cards"></div>
 </main>
 <script>
 (()=>{'use strict';
-const REPO='2whp4khjjp-bot/atleticozabal_web_principal',BRANCH='main';
-const files=["data/senior-rfaf.json","data/juvenil-dh-rfef.json","data/juvenil-b-rfaf.json","data/cadete-rfaf.json","data/cadete-b-rfaf.json","data/cadete-femenino-rfaf.json","data/infantil-a-rfaf.json","data/infantil-b-rfaf.json","data/alevin-a-rfaf.json","data/alevin-c-rfaf.json","data/alevin-atunara-a-rfaf.json","data/alevin-atunara-4a-rfaf.json","data/alevin-zabal-c-rfaf.json","data/alevin-atunara-b-rfaf.json","data/alevin-atunara-mariano-rfaf.json","data/benjamin-a-rfaf.json","data/benjamin-b-rfaf.json","data/benjamin-sebas-rfaf.json","data/benjamin-angel-rfaf.json","data/benjamin-javi-martin-rfaf.json","data/prebenjamin-polo-rfaf.json","data/prebenjamin-c-rfaf.json","data/prebenjamin-a-rfaf.json","data/prebenjamin-b-rfaf.json","data/bebe-a-rfaf.json","data/bebe-b-rfaf.json"];
+const REPO='2whp4khjjp-bot/atleticozabal_web_principal',BRANCH='main',TOKEN_KEY='zabal-admin-token-session-v1';
+const teams=[["senior","Sénior"],["juvenil-dh","Juvenil DH"],["juvenil-b","Juvenil B"],["cadete","Cadete A"],["cadete-b","Cadete B"],["cadete-femenino","Cadete femenino"],["infantil-a","Infantil A"],["infantil-b","Infantil B"],["alevin-a","Alevín A"],["alevin-c","Alevín Berrocal"],["alevin-atunara-a","Alevín Atunara Cristian"],["alevin-atunara-4a","Alevín Atunara Sergio"],["alevin-zabal-c","Alevín David"],["alevin-atunara-b","Alevín Atunara Adrián"],["alevin-atunara-mariano","Alevín Atunara Mariano"],["benjamin-a","Benjamín A"],["benjamin-b","Benjamín B"],["benjamin-sebas","Benjamín Sebas"],["benjamin-angel","Benjamín Ángel"],["benjamin-javi-martin","Benjamín Javi Martín"],["prebenjamin-polo","Prebenjamín Polo"],["prebenjamin-c","Prebenjamín Maico"],["prebenjamin-a","Prebenjamín A"],["prebenjamin-b","Prebenjamín B"],["bebe-a","Bebé A"],["bebe-b","Bebé B"]];
+const files=teams.map(([id,label])=>({id,label,path:'data/'+id+'-'+(id==='juvenil-dh'?'rfef':'rfaf')+'.json'}));
 const el=id=>document.getElementById(id);
-let data=null,sha='',currentPath='',originalMatch=null;
-const nice=file=>file.replace(/^data\//,'').replace(/-(rfaf|rfef)\.json$/,'').replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
-const say=(message,mode='')=>{el('status').className='status '+mode;el('status').textContent=message};
-const headers=()=>({'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+el('token').value.trim()});
-const pathUrl=path=>'https://api.github.com/repos/'+REPO+'/contents/'+path;
-for(const file of files){const option=document.createElement('option');option.value=file;option.textContent=nice(file);el('team').append(option)}
-function decode64(encoded){const binary=atob(encoded.replace(/\s/g,'')),bytes=Uint8Array.from(binary,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes)}
-function encode64(string){const bytes=new TextEncoder().encode(string);let raw='';for(let i=0;i<bytes.length;i+=8192)raw+=String.fromCharCode(...bytes.slice(i,i+8192));return btoa(raw)}
-async function readFile(path){const res=await fetch(pathUrl(path)+'?ref='+BRANCH+'&v='+Date.now(),{headers:headers(),cache:'no-store'});const body=await res.json();if(!res.ok)throw Error(body.message||'No se puede leer el archivo ('+res.status+')');return {sha:body.sha,json:JSON.parse(decode64(body.content))}}
-function formatMatch(m){return 'J'+m.round+' · '+(m.date||'Fecha pendiente')+' · '+(m.home||'Local')+' — '+(m.away||'Visitante')}
-function selectMatch(){const n=Number(el('match').value);if(!Number.isInteger(n)||!data?.matches?.[n]){el('editor').hidden=true;return}const m=data.matches[n];originalMatch=JSON.parse(JSON.stringify(m));el('matchHead').textContent=formatMatch(m);el('date').value=m.date||'';el('time').value=m.time||'';el('ground').value=m.ground||'';el('state').value=['suspended','postponed'].includes(m.status)?m.status:'';const valid=Array.isArray(m.score)&&m.score.length===2&&m.score.every(x=>Number.isFinite(Number(x))&&x!==null);el('scoreMode').value=valid?'final':'pending';el('homeScore').value=valid?m.score[0]:'';el('awayScore').value=valid?m.score[1]:'';toggleScore();el('editor').hidden=false}
-function toggleScore(){const active=el('scoreMode').value==='final';el('homeScore').disabled=!active;el('awayScore').disabled=!active}
-el('scoreMode').addEventListener('change',toggleScore);
-el('match').addEventListener('change',selectMatch);
-el('team').addEventListener('change',()=>{el('match').disabled=true;el('match').replaceChildren(new Option('Pulsa Cargar partidos',''));el('editor').hidden=true;data=null});
-el('clear').addEventListener('click',()=>{el('token').value='';say('Clave borrada de esta pantalla.')});
-el('load').addEventListener('click',async()=>{if(!el('team').value){say('Primero elige el equipo.','error');return}if(!el('token').value.trim()){say('Introduce un token autorizado de GitHub.','error');return}el('load').disabled=true;say('Leyendo calendario del equipo…');try{currentPath=el('team').value;const value=await readFile(currentPath);data=value.json;sha=value.sha;if(!Array.isArray(data.matches))throw Error('Archivo sin partidos válidos');el('match').replaceChildren(new Option('Selecciona el partido',''));data.matches.forEach((m,i)=>el('match').add(new Option(formatMatch(m),String(i))));el('match').disabled=false;el('editor').hidden=true;say('Cargados '+data.matches.length+' partidos. Elige la jornada.','success')}catch(e){say('No se pudo cargar: '+e.message,'error')}finally{el('load').disabled=false}});
-el('reset').addEventListener('click',selectMatch);
-el('editor').addEventListener('submit',async e=>{e.preventDefault();if(!data||!sha||!el('token').value.trim()){say('Vuelve a cargar los datos y la autorización.','error');return}const i=Number(el('match').value),old=data.matches[i];if(!old)return;const date=el('date').value,time=el('time').value,ground=el('ground').value.trim(),state=el('state').value,mode=el('scoreMode').value;
-if(!/^\d{4}-\d{2}-\d{2}$/.test(date)){say('Introduce una fecha válida.','error');return}
-let score=null;if(mode==='final'){const h=el('homeScore').value,a=el('awayScore').value;if(!/^\d{1,2}$/.test(h)||!/^\d{1,2}$/.test(a)){say('Introduce los goles de ambos equipos (0 a 99).','error');return}score=[Number(h),Number(a)]}
-if(state&&score){say('Un partido suspendido o aplazado no puede tener resultado final.','error');return}
-const next={...old,date,time:time||null,ground:ground||null,score};if(score)next.scoreSource='manual:github-admin';else delete next.scoreSource;
-if(state){next.status=state;next.statusSource='manual:github-admin'}else{delete next.status;delete next.statusSource;delete next.statusNote}
-if(JSON.stringify(next)===JSON.stringify(old)){say('No hay cambios que guardar.');return}
-el('save').disabled=true;say('Guardando cambios en GitHub…');try{const fileNow=await readFile(currentPath);if(fileNow.sha!==sha)throw Error('Otro proceso ha actualizado este equipo. Pulsa «Cargar partidos» antes de guardar para evitar perder datos.');
-const updated={...data,matches:[...data.matches]};updated.matches[i]=next;updated.updatedAt=new Date().toISOString();
-const res=await fetch(pathUrl(currentPath),{method:'PUT',headers:{...headers(),'Content-Type':'application/json'},body:JSON.stringify({message:'Actualización manual partido J'+old.round+' · '+currentPath,content:encode64(JSON.stringify(updated,null,2)+'\n'),sha,branch:BRANCH})});
-const result=await res.json();if(!res.ok)throw Error(result.message||'Error GitHub HTTP '+res.status);
-data=updated;sha=result.content.sha;originalMatch=JSON.parse(JSON.stringify(next));el('match').options[i+1].textContent=formatMatch(next);
-say('Partido actualizado y guardado. La web y el calendario ICS se publicarán mediante GitHub Pages y la regeneración de ICS.','success');
-}catch(error){say('No se pudo guardar: '+error.message,'error')}finally{el('save').disabled=false}});
+let weekOffset=0,all=[],loaded=false,cache=new Map(),editing=null;
+const fmt=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'numeric',month:'short',timeZone:'Europe/Madrid'});
+const dateOnly=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'});
+const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+function weekBounds(){const now=new Date(),date=dateOnly.format(now),day=new Date(date+'T12:00:00Z'),dow=(day.getUTCDay()+6)%7;day.setUTCDate(day.getUTCDate()-dow+weekOffset*7);const start=day.toISOString().slice(0,10);day.setUTCDate(day.getUTCDate()+6);return [start,day.toISOString().slice(0,10)]}
+function formatDate(str){return fmt.format(new Date(str+'T12:00:00Z'))}
+function status(text,type=''){el('status').className='notice '+type;el('status').textContent=text}
+function headers(){return {'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+el('token').value.trim()}}
+function api(path){return 'https://api.github.com/repos/'+REPO+'/contents/'+path}
+function decode(s){return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0)))}
+function encode(s){let bytes=new TextEncoder().encode(s),parts=[];for(let i=0;i<bytes.length;i+=8192)parts.push(String.fromCharCode(...bytes.slice(i,i+8192)));return btoa(parts.join(''))}
+async function fetchFile(file){const r=await fetch(api(file.path)+'?ref='+BRANCH+'&v='+Date.now(),{headers:headers(),cache:'no-store'});const d=await r.json();if(!r.ok)throw Error(d.message||'GitHub HTTP '+r.status);return {sha:d.sha,data:JSON.parse(decode(d.content))}}
+function scoreValid(m){return Array.isArray(m.score)&&m.score.length===2&&m.score.every(n=>n!==null&&n!==''&&Number.isFinite(Number(n)))}
+function club(n){return /ATLETICO (ZABAL|ATUNARA)|ATUNARA ATLETICO/.test(norm(n))}
+function render(){
+ const [start,end]=weekBounds();el('weekLabel').textContent=formatDate(start)+' – '+formatDate(end);el('cards').replaceChildren();const filter=el('teamFilter').value;
+ const matches=all.filter(x=>x.m.date>=start&&x.m.date<=end&&(!filter||x.file.id===filter)).sort((a,b)=>(a.m.date+' '+(a.m.time||'99:99')).localeCompare(b.m.date+' '+(b.m.time||'99:99')));el('counter').textContent=matches.length+' partidos';
+ if(!loaded){el('cards').textContent='Accede con tu clave para cargar los partidos.';return}
+ if(!matches.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No hay partidos registrados esta semana.';el('cards').append(empty);return}
+ for(const entry of matches){const m=entry.m,card=document.createElement('article');card.className='card '+(club(m.home)?'home':'away');const main=document.createElement('div');main.className='cardmain';const left=document.createElement('div');const meta=document.createElement('div');meta.className='meta';meta.textContent=entry.file.label+' · J'+m.round+' · '+formatDate(m.date);const fixture=document.createElement('div');fixture.className='fixture';fixture.textContent=m.home+' – '+m.away;const venue=document.createElement('div');venue.className='small';venue.textContent=(m.ground||'Campo pendiente');left.append(meta,fixture,venue);
+ const right=document.createElement('div');right.className='right';const value=document.createElement('span');value.className='value';value.textContent=m.status==='suspended'?'SUSPENDIDO':m.status==='postponed'?'APLAZADO':scoreValid(m)?m.score.join('–'):(m.time||'Hora pendiente');const button=document.createElement('button');button.textContent='✎ Editar';button.className='secondary';button.type='button';button.addEventListener('click',()=>{editing=entry;render()});right.append(value,button);main.append(left,right);card.append(main);
+ if(editing&&editing.file.path===entry.file.path&&editing.index===entry.index){card.append(createEditor(entry,()=>{editing=null;render()}))}
+ el('cards').append(card)
+ }
+}
+function createEditor(entry,close){const m=entry.m,section=document.createElement('form');section.className='edit';
+ function field(label,element){const wrapper=document.createElement('div');const l=document.createElement('label');l.textContent=label;wrapper.append(l,element);section.append(wrapper);return element}
+ const time=document.createElement('input');time.type='time';time.value=m.time||'';field('Hora de inicio',time);
+ const mode=document.createElement('select');for(const [v,t] of [['pending','Sin resultado'],['final','Resultado final']])mode.add(new Option(t,v));mode.value=scoreValid(m)?'final':'pending';field('Marcador',mode);
+ const scores=document.createElement('div');scores.className='scorefields';const home=document.createElement('input'),away=document.createElement('input');for(const s of [home,away]){s.type='number';s.min='0';s.max='99';s.placeholder='0';s.inputMode='numeric'}home.value=scoreValid(m)?m.score[0]:'';away.value=scoreValid(m)?m.score[1]:'';scores.append(home,away);field('Local / visitante',scores);
+ const state=document.createElement('select');for(const [v,t] of [['','Normal'],['suspended','Suspendido'],['postponed','Aplazado']])state.add(new Option(t,v));state.value=['suspended','postponed'].includes(m.status)?m.status:'';field('Estado',state);
+ function toggle(){home.disabled=away.disabled=mode.value!=='final'}mode.addEventListener('change',toggle);toggle();
+ const actions=document.createElement('div');actions.className='actions';const save=document.createElement('button');save.type='submit';save.textContent='Guardar y publicar';const cancel=document.createElement('button');cancel.type='button';cancel.className='secondary';cancel.textContent='Cancelar';cancel.addEventListener('click',close);const msg=document.createElement('span');msg.className='small';actions.append(save,cancel,msg);section.append(actions);
+ section.addEventListener('submit',async e=>{e.preventDefault();const validG=val=>/^\d{1,2}$/.test(val)&&Number(val)<=99;let score=null;if(mode.value==='final'){if(!validG(home.value)||!validG(away.value)){msg.textContent='Introduce ambos goles (0–99).';return}score=[Number(home.value),Number(away.value)]}
+ if(state.value&&score){msg.textContent='Un partido aplazado o suspendido no puede tener resultado.';return}
+ const updated={...m,time:time.value||null,score};if(score)updated.scoreSource='manual:github-admin';else delete updated.scoreSource;
+ if(state.value){updated.status=state.value;updated.statusSource='manual:github-admin'}else{delete updated.status;delete updated.statusSource;delete updated.statusNote}
+ if(JSON.stringify(updated)===JSON.stringify(m)){msg.textContent='Sin cambios.';return}
+ save.disabled=true;msg.textContent='Guardando…';
+ try{
+ const current=await fetchFile(entry.file);const previously=current.data.matches[entry.index];
+ // Comprobar la identidad real del partido y su estado antes de sobrescribirlo.
+ if(!previously||String(previously.round)!==String(m.round)||norm(previously.home)!==norm(m.home)||norm(previously.away)!==norm(m.away)||JSON.stringify(previously)!==JSON.stringify(m))throw Error('Este partido ha cambiado desde que lo cargaste. Pulsa Actualizar para evitar sobrescribir cambios.');
+ current.data.matches[entry.index]=updated;current.data.updatedAt=new Date().toISOString();
+ const payload={message:'Edición manual '+entry.file.id+' J'+m.round,content:encode(JSON.stringify(current.data,null,2)+'\n'),sha:current.sha,branch:BRANCH};
+ const response=await fetch(api(entry.file.path),{method:'PUT',headers:{...headers(),'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await response.json();if(!response.ok)throw Error(result.message||'GitHub HTTP '+response.status);
+ cache.set(entry.file.path,{sha:result.content.sha,data:current.data});entry.m=updated;all=all.map(x=>x.file.path===entry.file.path&&x.index===entry.index?{...x,m:updated}:x);editing=null;render();status('✅ Guardado en GitHub. La web y los calendarios se actualizarán al publicarse el cambio.','success');
+ }catch(error){msg.textContent='Error: '+error.message;status(msg.textContent,'error')}finally{save.disabled=false}
+ });return section}
+async function load(){if(!el('token').value.trim()){status('Introduce el token de GitHub.','error');return}el('connect').disabled=true;status('Cargando partidos de los equipos…');const outcomes=await Promise.allSettled(files.map(async file=>({file,result:await fetchFile(file)})));const next=[],failed=[];cache.clear();for(let i=0;i<outcomes.length;i++){const o=outcomes[i];if(o.status==='fulfilled'){const {file,result}=o.value;cache.set(file.path,result);(result.data.matches||[]).forEach((m,index)=>{if(m.date)next.push({file,m,index})})}else failed.push(files[i].label)}all=next;loaded=true;editing=null;render();el('connect').disabled=false;if(failed.length)status('Cargados '+(files.length-failed.length)+' equipos. No se pudieron consultar: '+failed.join(', ')+'.','error');else status('✅ Acceso correcto. '+files.length+' equipos cargados. Ya puedes editar las tarjetas.','success')}
+files.forEach(f=>el('teamFilter').add(new Option(f.label,f.id)));
+el('token').value=sessionStorage.getItem(TOKEN_KEY)||'';el('connect').addEventListener('click',()=>{sessionStorage.setItem(TOKEN_KEY,el('token').value.trim());load()});
+el('logout').addEventListener('click',()=>{el('token').value='';sessionStorage.removeItem(TOKEN_KEY);loaded=false;all=[];editing=null;render();status('Sesión cerrada; clave eliminada de esta pestaña.')});
+el('prev').addEventListener('click',()=>{weekOffset--;editing=null;render()});el('next').addEventListener('click',()=>{weekOffset++;editing=null;render()});el('teamFilter').addEventListener('change',()=>{editing=null;render()});render();
+if(el('token').value)load();
 })();
 </script></body></html>
