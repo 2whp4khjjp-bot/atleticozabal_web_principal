@@ -1,0 +1,41 @@
+name: Regenerar calendarios tras cambios manuales
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/*-rfaf.json'
+      - 'data/*-rfef.json'
+      - 'scripts/render-*-ics.js'
+      - 'scripts/ics-acta-details.js'
+      - '.github/workflows/render-manual-calendars.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: render-manual-calendars
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Regenerar suscripciones iCal y Google Calendar
+        run: |
+          set -e
+          for script in scripts/render-*-ics.js; do
+            node "$script"
+          done
+      - name: Publicar los calendarios nuevos
+        run: |
+          git config user.name "Atlético Zabal · Calendarios"
+          git config user.email "actions@github.com"
+          git add calendario-*.ics
+          if git diff --cached --quiet; then
+            echo "Calendarios sin cambios"
+            exit 0
+          fi
+          git commit -m "Actualizar iCal tras edición manual de partidos"
+          bash scripts/push-calendar-update.sh
