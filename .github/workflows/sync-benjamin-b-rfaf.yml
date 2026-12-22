@@ -1,15 +1,6 @@
 name: Sincronizar Benjamín B · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-benjamin-b-rfaf.js'
-      - 'scripts/render-benjamin-b-ics.js'
-      - 'scripts/validate-benjamin-b.js'
-  schedule:
-    - cron: '24 8 * * *'
-    - cron: '24 9 * * *'
 permissions:
   contents: write
 concurrency:
