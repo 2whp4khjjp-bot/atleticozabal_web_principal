@@ -1,15 +1,6 @@
 name: Sincronizar Benjamín · Ángel · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-benjamin-angel-rfaf.js'
-      - 'scripts/render-benjamin-angel-ics.js'
-      - 'scripts/validate-benjamin-angel.js'
-  schedule:
-    - cron: '20 8 * * *'
-    - cron: '20 9 * * *'
 permissions:
   contents: write
 concurrency:
