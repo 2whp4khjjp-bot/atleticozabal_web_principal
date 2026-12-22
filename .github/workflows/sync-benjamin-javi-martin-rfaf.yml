@@ -1,15 +1,6 @@
 name: Sincronizar Benjamín · Javi Martin · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-benjamin-javi-martin-rfaf.js'
-      - 'scripts/render-benjamin-javi-martin-ics.js'
-      - 'scripts/validate-benjamin-javi-martin.js'
-  schedule:
-    - cron: '35 8 * * *'
-    - cron: '35 9 * * *'
 permissions:
   contents: write
 concurrency:
