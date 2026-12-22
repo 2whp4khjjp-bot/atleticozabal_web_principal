@@ -2,7 +2,7 @@
   "source": "https://marcadores.rfef.es/pnfg/NPcd/NFG_VisCalendario_Vis?cod_primaria=1000120&codtemporada=22&codcompeticion=33836116&codgrupo=33836120&CodJornada=1",
   "resultsSource": "https://marcadores.rfef.es/pnfg/NPcd/NFG_CmpJornada?cod_primaria=1000120&CodCompeticion=33836116&CodGrupo=33836120&CodTemporada=22",
   "classificationSource": "https://marcadores.rfef.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codjornada=1&codcompeticion=33836116&codgrupo=33836120",
-  "updatedAt": "2026-12-22T12:09:09.392Z",
+  "updatedAt": "2026-12-22T12:10:49.720Z",
   "standing": {
     "position": 15,
     "points": 2,
@@ -210,9 +210,13 @@
       "home": "Real Betis Balompié",
       "away": "Atlético Zabal",
       "ground": "Ciudad Deportiva Rafael Gordillo A-3 HN",
-      "score": null,
+      "score": [
+        4,
+        2
+      ],
       "actaUrl": null,
-      "timeSource": "Real Betis Balompié · agenda oficial"
+      "timeSource": "Real Betis Balompié · agenda oficial",
+      "scoreSource": "manual:pin-admin"
     },
     {
       "round": 17,
