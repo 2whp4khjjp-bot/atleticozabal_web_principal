@@ -1,15 +1,6 @@
 name: Sincronizar Alevines Grupo 5 · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-alevines-g5-rfaf.js'
-      - 'scripts/render-alevines-g5-ics.js'
-      - 'scripts/validate-alevines-g5.js'
-  schedule:
-    - cron: '12 8 * * *'
-    - cron: '12 9 * * *'
 permissions:
   contents: write
 concurrency:
