@@ -1,15 +1,6 @@
 name: Sincronizar Infantil B · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-infantil-b-rfaf.js'
-      - 'scripts/render-infantil-b-ics.js'
-      - 'scripts/validate-infantil-b.js'
-  schedule:
-    - cron: '44 8 * * *'
-    - cron: '44 9 * * *'
 permissions:
   contents: write
 concurrency:
