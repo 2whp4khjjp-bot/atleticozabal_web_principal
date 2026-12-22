@@ -1,12 +1,6 @@
 name: Sincronizar Alevines Grupo 4 · RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/sync-alevines-g4-rfaf.js'
-  schedule:
-    - cron: '8 8 * * *'
-    - cron: '8 9 * * *'
 permissions:
   contents: write
 concurrency:
