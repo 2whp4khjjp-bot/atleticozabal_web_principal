@@ -1,17 +1,6 @@
 name: Sincronizar nuevas categorías base RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/sync-new-youth-rfaf.js'
-      - 'scripts/render-new-youth-ics.js'
-      - 'scripts/read-rfaf-acta-score.js'
-      - '.github/workflows/sync-new-youth-rfaf.yml'
-  schedule:
-    - cron: '56 8 * * *'
-    - cron: '56 9 * * *'
-    # Repasos tras los partidos: 17:15-00:15 peninsular (horario de verano).
-    - cron: '15 15-22 * * *'
 permissions:
   contents: write
 concurrency:
