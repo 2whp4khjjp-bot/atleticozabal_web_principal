@@ -1,18 +1,6 @@
 name: Sincronizar Benjamín · Sebas · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-benjamin-sebas-rfaf.js'
-      - 'scripts/render-benjamin-sebas-ics.js'
-      - 'scripts/validate-benjamin-sebas.js'
-      - '.github/workflows/sync-benjamin-sebas-rfaf.yml'
-  schedule:
-    - cron: '28 8 * * *'
-    - cron: '28 9 * * *'
-    # Segundo repaso diario si la RFAF no respondió durante la mañana.
-    - cron: '28 18 * * *'
 permissions:
   contents: write
 concurrency:
