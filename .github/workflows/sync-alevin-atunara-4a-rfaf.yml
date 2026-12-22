@@ -1,14 +1,6 @@
 name: Sincronizar Alevín Atunara 4ª Andaluza · RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/sync-alevin-atunara-4a-rfaf.js'
-      - 'scripts/read-rfaf-acta-score.js'
-  schedule:
-    - cron: '20 8 * * *'
-    - cron: '20 9 * * *'
-    - cron: '25 15-22 * * *'
 permissions:
   contents: write
 concurrency:
