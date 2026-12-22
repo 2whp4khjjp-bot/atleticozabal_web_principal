@@ -1,8 +1,6 @@
 name: Sincronizar Benjamín A · RFAF
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 8,9 * * *'
 permissions:
   contents: write
 concurrency:
@@ -15,7 +13,7 @@ jobs:
     steps:
       - name: Comprobar hora peninsular
         id: window
-        run: echo "run=$(TZ=Europe/Madrid date +%H | grep -qx 10 && echo true || echo false)" >> "$GITHUB_OUTPUT"
+        run: echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
         if: steps.window.outputs.run == 'true'
       - name: Instalar Playwright y Chromium
