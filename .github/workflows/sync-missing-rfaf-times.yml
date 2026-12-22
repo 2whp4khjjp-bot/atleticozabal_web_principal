@@ -1,14 +1,6 @@
 name: Recuperar horarios pendientes RFAF
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'scripts/rfaf-actas.js'
-      - 'scripts/sync-missing-rfaf-times.js'
-      - 'tests/rfaf-schedule.test.js'
-      - '.github/workflows/sync-missing-rfaf-times.yml'
-  schedule:
-    - cron: '35 7,10,13,16,19 * * *'
 permissions:
   contents: write
 concurrency:
