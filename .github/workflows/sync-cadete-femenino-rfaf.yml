@@ -1,15 +1,6 @@
 name: Sincronizar Cadete Femenino · RFAF
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/sync-cadete-femenino-rfaf.js'
-      - 'scripts/render-cadete-femenino-ics.js'
-      - 'scripts/validate-cadete-femenino.js'
-  schedule:
-    - cron: '36 8 * * *'
-    - cron: '36 9 * * *'
 permissions:
   contents: write
 concurrency:
