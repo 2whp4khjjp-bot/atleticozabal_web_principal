@@ -19,7 +19,7 @@ El PIN tiene seis cifras y se almacena con PBKDF2-SHA-256 (600000 iteraciones, s
 
 ## Recuperación de la cuenta principal
 
-No se puede generar un enlace de recuperación desde la parte pública. Un operador autorizado debe revocar todas las sesiones, desactivar temporalmente el acceso principal desde el servidor y preparar una recuperación controlada. No borrar al propietario ni su historial desde el navegador. La pérdida del PIN principal requiere esa intervención privada; los PIN secundarios se cambian desde Administradores.
+No se puede generar un enlace de recuperación desde la parte pública. Un operador autorizado debe preparar una recuperación controlada en el servidor: revocar las sesiones, actualizar el hash del nuevo PIN elegido privadamente por el propietario e incrementar su `credential_version`. No borrar al propietario ni su historial y no reutilizar la activación inicial. La pérdida del PIN principal requiere esa intervención privada; los PIN secundarios se cambian desde Administradores.
 
 ## Despliegue
 
