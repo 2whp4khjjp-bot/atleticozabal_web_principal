@@ -1,98 +1,20 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Administración con PIN · Atlético Zabal</title>
-<link rel="icon" href="assets/escudo-zabal.png" type="image/png"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{--blue:#173a6a;--yellow:#f4c800;--ink:#15263d;--muted:#60748a;--line:#cbd8e6}*{box-sizing:border-box}body{margin:0;background:#edf4fb;color:var(--ink);font:15px Outfit,Arial,sans-serif}
-header{background:var(--blue);border-bottom:5px solid var(--yellow);padding:17px max(16px,calc((100vw - 1060px)/2));color:#fff;font-weight:800}header a{color:white;text-decoration:none}
-main{max-width:1060px;margin:auto;padding:21px 14px 90px}h1{font-size:clamp(28px,5vw,39px);letter-spacing:-.04em;margin:4px 0 2px}
-p{color:var(--muted);line-height:1.55}.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-button,.btn{border:0;border-radius:8px;padding:10px 14px;background:var(--blue);color:#fff;font:800 13px Outfit;cursor:pointer;text-decoration:none}button:disabled{opacity:.5;cursor:default}.secondary{background:#e2ebf5;color:var(--blue)}
-.panel{border:1px solid var(--line);border-radius:13px;background:#fff;padding:14px 16px;margin:14px 0}label{font-size:12px;font-weight:800;color:var(--muted);display:block;margin-bottom:5px}
-input,select{width:100%;border:1px solid #b6c8da;border-radius:8px;font:700 14px Outfit,Arial,sans-serif;padding:9px;min-height:40px;background:#fff;color:var(--ink)}input:focus,select:focus{outline:2px solid #c6a400}
-.login{display:flex;gap:10px;align-items:end;flex-wrap:wrap}.login>div{flex:1;min-width:210px}
-.note{font-size:12px;margin:5px 0}.week{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0 14px}.week>strong{text-align:center;font-size:16px}
-.filters{display:flex;align-items:center;gap:9px;margin:12px 0;flex-wrap:wrap}.filters select{max-width:260px}
-.notice{background:#e7f0fa;border-radius:9px;padding:12px;color:#234669;font-size:13px;font-weight:700}
-.notice.error{background:#fff0ed;color:#9b382c}.notice.success{background:#ebf8ee;color:#26703a}
-.cards{display:grid;gap:12px}.card{background:white;border:1px solid var(--line);border-left:6px solid var(--yellow);border-radius:13px;overflow:hidden}.card.away{border-left-color:var(--blue)}
-.cardmain{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:13px 15px}
-.meta{font-weight:900;color:var(--blue);font-size:13px}.fixture{font-weight:800;font-size:17px;line-height:1.4;margin:5px 0}.small{color:var(--muted);font-size:12px}.right{display:flex;gap:12px;align-items:center;flex-shrink:0}.value{font-weight:900;font-size:20px;color:var(--blue)}
-.edit{border-top:1px solid #e4edf5;background:#f8fbff;padding:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.edit .actions{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.edit .scorefields{display:flex;gap:6px}.edit .scorefields input{min-width:0}
-.counter{font-size:12px;color:#697e94}.empty{padding:24px;text-align:center;background:white;border-radius:12px;color:var(--muted)}
-@media(max-width:650px){.cardmain{align-items:flex-start}.right{flex-direction:column;align-items:flex-end;gap:8px}.fixture{font-size:15px}.value{font-size:18px}.edit{grid-template-columns:repeat(2,minmax(0,1fr))}.week>strong{font-size:13px}}
-</style></head><body><header><a href="proximos-partidos.html">← Atlético Zabal · Partidos de la semana</a></header>
-<main><div class="bar"><div><div style="font-size:11px;font-weight:800;letter-spacing:.1em;color:#56718c">ADMINISTRACIÓN</div><h1>Partidos de la semana</h1><p style="margin-top:0">Edita la hora o el resultado directamente. Los cambios se guardan en la web del club.</p></div><a class="btn secondary" href="admin-partidos-avanzado.html">Edición avanzada ↗</a></div>
-<section class="panel"><div class="login"><div><label for="pin">PIN de administrador (6 cifras)</label><input id="pin" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="off" placeholder="••••••"></div><button id="connect" type="button">Entrar</button><button id="logout" type="button" class="secondary">Cerrar sesión</button><button id="refresh" type="button" class="secondary" disabled>Actualizar</button></div><p class="note">La sesión queda recordada en este dispositivo durante 30 días. El PIN y el token de GitHub no se guardan en la web. <a href="admin-partidos.html">Acceso anterior con GitHub</a>.</p><div id="status" class="notice" role="status">Introduce tu PIN de seis cifras.</div></section>
-<div class="week"><button id="prev" class="secondary">← Anterior</button><strong id="weekLabel"></strong><button id="next" class="secondary">Siguiente →</button></div>
-<div class="filters"><label for="teamFilter" style="margin:0">Equipo</label><select id="teamFilter"><option value="">Todos los equipos</option></select><span class="counter" id="counter"></span></div>
-<div class="cards" id="cards"></div>
-</main>
-<script>
-(()=>{'use strict';
-const ENDPOINT='https://vkcvbhtnnbqtxpijocbm.supabase.co/functions/v1/zabal-partidos-admin',SESSION_KEY='zabal-pin-admin-session-v1';
-const teams=[["senior","Sénior"],["juvenil-dh","Juvenil DH"],["juvenil-b","Juvenil B"],["cadete","Cadete A"],["cadete-b","Cadete B"],["cadete-femenino","Cadete femenino"],["infantil-a","Infantil A"],["infantil-b","Infantil B"],["alevin-a","Alevín A"],["alevin-c","Alevín Berrocal"],["alevin-atunara-a","Alevín Atunara Cristian"],["alevin-atunara-4a","Alevín Atunara Sergio"],["alevin-zabal-c","Alevín David"],["alevin-atunara-b","Alevín Atunara Adrián"],["alevin-atunara-mariano","Alevín Atunara Mariano"],["benjamin-a","Benjamín A"],["benjamin-b","Benjamín B"],["benjamin-sebas","Benjamín Sebas"],["benjamin-angel","Benjamín Ángel"],["benjamin-javi-martin","Benjamín Javi Martín"],["prebenjamin-polo","Prebenjamín Polo"],["prebenjamin-c","Prebenjamín Maico"],["prebenjamin-a","Prebenjamín A"],["prebenjamin-b","Prebenjamín B"],["bebe-a","Bebé A"],["bebe-b","Bebé B"]];
-const files=teams.map(([id,label])=>({id,label,path:'data/'+id+'-'+(id==='juvenil-dh'?'rfef':'rfaf')+'.json'}));
-const el=id=>document.getElementById(id);
-let weekOffset=0,all=[],loaded=false,cache=new Map(),editing=null;
-const fmt=new Intl.DateTimeFormat('es-ES',{weekday:'short',day:'numeric',month:'short',timeZone:'Europe/Madrid'});
-const dateOnly=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'});
-const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
-function weekBounds(){const now=new Date(),date=dateOnly.format(now),day=new Date(date+'T12:00:00Z'),dow=(day.getUTCDay()+6)%7;day.setUTCDate(day.getUTCDate()-dow+weekOffset*7);const start=day.toISOString().slice(0,10);day.setUTCDate(day.getUTCDate()+6);return [start,day.toISOString().slice(0,10)]}
-function formatDate(str){return fmt.format(new Date(str+'T12:00:00Z'))}
-function status(text,type=''){el('status').className='notice '+type;el('status').textContent=text}
-async function request(action,data={}){const session=localStorage.getItem(SESSION_KEY)||'';let response;try{response=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},cache:'no-store',body:JSON.stringify({action,session,...data})})}catch(e){throw Error('No se pudo conectar con Supabase: '+e.message)}const result=await response.json();if(!response.ok){if(response.status===401&&action!=='login'){localStorage.removeItem(SESSION_KEY);loaded=false;render()}throw Error(result.error||'Error '+response.status)}return result}
-async function fetchFile(file){return await request('load',{team:file.id})}
-function scoreValid(m){return Array.isArray(m.score)&&m.score.length===2&&m.score.every(n=>n!==null&&n!==''&&Number.isFinite(Number(n)))}
-function club(n){return /ATLETICO (ZABAL|ATUNARA)|ATUNARA ATLETICO/.test(norm(n))}
-function render(){
- const [start,end]=weekBounds();el('weekLabel').textContent=formatDate(start)+' – '+formatDate(end);el('cards').replaceChildren();const filter=el('teamFilter').value;
- const matches=all.filter(x=>x.m.date>=start&&x.m.date<=end&&(!filter||x.file.id===filter)).sort((a,b)=>(a.m.date+' '+(a.m.time||'99:99')).localeCompare(b.m.date+' '+(b.m.time||'99:99')));el('counter').textContent=matches.length+' partidos';
- if(!loaded){el('cards').textContent='Introduce el PIN para cargar los partidos.';return}
- if(!matches.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No hay partidos registrados esta semana.';el('cards').append(empty);return}
- for(const entry of matches){const m=entry.m,card=document.createElement('article');card.className='card '+(club(m.home)?'home':'away');const main=document.createElement('div');main.className='cardmain';const left=document.createElement('div');const meta=document.createElement('div');meta.className='meta';meta.textContent=entry.file.label+' · J'+m.round+' · '+formatDate(m.date);const fixture=document.createElement('div');fixture.className='fixture';fixture.textContent=m.home+' – '+m.away;const venue=document.createElement('div');venue.className='small';venue.textContent=(m.ground||'Campo pendiente');left.append(meta,fixture,venue);
- const right=document.createElement('div');right.className='right';const value=document.createElement('span');value.className='value';value.textContent=m.status==='suspended'?'SUSPENDIDO':m.status==='postponed'?'APLAZADO':scoreValid(m)?m.score.join('–'):(m.time||'Hora pendiente');const button=document.createElement('button');button.textContent='✎ Editar';button.className='secondary';button.type='button';button.addEventListener('click',()=>{editing=entry;render()});right.append(value,button);main.append(left,right);card.append(main);
- if(editing&&editing.file.path===entry.file.path&&editing.index===entry.index){card.append(createEditor(entry,()=>{editing=null;render()}))}
- el('cards').append(card)
- }
-}
-function createEditor(entry,close){const m=entry.m,section=document.createElement('form');section.className='edit';
- function field(label,element){const wrapper=document.createElement('div');const l=document.createElement('label');l.textContent=label;wrapper.append(l,element);section.append(wrapper);return element}
- const time=document.createElement('input');time.type='time';time.value=m.time||'';field('Hora de inicio',time);
- const mode=document.createElement('select');for(const [v,t] of [['pending','Sin resultado'],['final','Resultado final']])mode.add(new Option(t,v));mode.value=scoreValid(m)?'final':'pending';field('Marcador',mode);
- const scores=document.createElement('div');scores.className='scorefields';const home=document.createElement('input'),away=document.createElement('input');for(const s of [home,away]){s.type='number';s.min='0';s.max='99';s.placeholder='0';s.inputMode='numeric'}home.value=scoreValid(m)?m.score[0]:'';away.value=scoreValid(m)?m.score[1]:'';scores.append(home,away);field('Local / visitante',scores);
- const state=document.createElement('select');for(const [v,t] of [['','Normal'],['suspended','Suspendido'],['postponed','Aplazado']])state.add(new Option(t,v));state.value=['suspended','postponed'].includes(m.status)?m.status:'';field('Estado',state);
- function toggle(){home.disabled=away.disabled=mode.value!=='final'}mode.addEventListener('change',toggle);toggle();
- const actions=document.createElement('div');actions.className='actions';const save=document.createElement('button');save.type='submit';save.textContent='Guardar y publicar';const cancel=document.createElement('button');cancel.type='button';cancel.className='secondary';cancel.textContent='Cancelar';cancel.addEventListener('click',close);const msg=document.createElement('span');msg.className='small';actions.append(save,cancel,msg);section.append(actions);
- section.addEventListener('submit',async e=>{e.preventDefault();const validG=val=>/^\d{1,2}$/.test(val)&&Number(val)<=99;let score=null;if(mode.value==='final'){if(!validG(home.value)||!validG(away.value)){msg.textContent='Introduce ambos goles (0–99).';return}score=[Number(home.value),Number(away.value)]}
- if(state.value&&score){msg.textContent='Un partido aplazado o suspendido no puede tener resultado.';return}
- const updated={...m,time:time.value||null,score};if(score)updated.scoreSource='manual:pin-admin';else delete updated.scoreSource;
- if(state.value){updated.status=state.value;updated.statusSource='manual:pin-admin'}else{delete updated.status;delete updated.statusSource;delete updated.statusNote}
- if(JSON.stringify(updated)===JSON.stringify(m)){msg.textContent='Sin cambios.';return}
- save.disabled=true;msg.textContent='Guardando…';
- try{
- const current=cache.get(entry.file.path);if(!current)throw Error('Actualiza los partidos antes de editar.');
- const result=await request('save',{team:entry.file.id,index:entry.index,sha:current.sha,identity:[m.round,m.home,m.away,m.date],edit:{time:time.value||null,score,status:state.value}});
- cache.set(entry.file.path,{sha:result.sha,data:result.data});entry.m=result.data.matches[entry.index];
- all=all.map(x=>x.file.path===entry.file.path&&x.index===entry.index?{...x,m:entry.m}:x);editing=null;render();
- status('✅ Guardado en GitHub. La web y los calendarios se actualizarán al publicarse el cambio.','success');
- }catch(error){msg.textContent='Error: '+error.message;status(msg.textContent,'error')}finally{save.disabled=false}
- });return section}
-async function load(){if(!localStorage.getItem(SESSION_KEY)){status('Introduce el PIN para acceder.','error');return}
- el('refresh').disabled=true;status('Cargando partidos de los equipos…');
- const outcomes=await Promise.allSettled(files.map(async file=>({file,result:await fetchFile(file)})));
- const next=[],failed=[];cache.clear();for(let i=0;i<outcomes.length;i++){const o=outcomes[i];if(o.status==='fulfilled'){const {file,result}=o.value;cache.set(file.path,result);(result.data.matches||[]).forEach((m,index)=>{if(m.date)next.push({file,m,index})})}else failed.push(files[i].label)}
- all=next;loaded=next.length>0;editing=null;render();el('refresh').disabled=false;
- if(failed.length)status('Cargados '+(files.length-failed.length)+' equipos. No se pudieron consultar: '+failed.join(', ')+'.','error');
- else status('✅ Acceso correcto. '+files.length+' equipos cargados. Ya puedes editar las tarjetas.','success');
-}
-files.forEach(f=>el('teamFilter').add(new Option(f.label,f.id)));
-el('connect').addEventListener('click',async()=>{const pin=el('pin').value;if(!/^\d{6}$/.test(pin)){status('Introduce exactamente seis cifras.','error');return}el('connect').disabled=true;status('Comprobando PIN…');try{const result=await request('login',{pin});localStorage.setItem(SESSION_KEY,result.session);el('pin').value='';await load()}catch(e){status(e.message,'error')}finally{el('connect').disabled=false}});
-el('pin').addEventListener('keydown',e=>{if(e.key==='Enter')el('connect').click()});
-el('logout').addEventListener('click',async()=>{try{if(localStorage.getItem(SESSION_KEY))await request('logout')}catch(e){}localStorage.removeItem(SESSION_KEY);loaded=false;all=[];editing=null;el('pin').value='';render();status('Sesión cerrada. Introduce el PIN para volver a entrar.')});
-el('refresh').addEventListener('click',load);
-el('prev').addEventListener('click',()=>{weekOffset--;editing=null;render()});
-el('next').addEventListener('click',()=>{weekOffset++;editing=null;render()});
-el('teamFilter').addEventListener('change',()=>{editing=null;render()});
-render();if(localStorage.getItem(SESSION_KEY))load();
-})();
-</script></body></html>
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Administración · Atlético Zabal</title><link rel="icon" href="assets/escudo-zabal.png"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/admin-panel.css?v=3"><script src="assets/admin-panel.js?v=3" defer></script></head><body>
+<header><a href="index.html">atlético<span>zabal</span></a><a href="proximos-partidos.html">← Ver la web</a></header>
+<main><p class="eyebrow">ÁREA PRIVADA</p><h1>Administración del club</h1><p>Horarios, resultados y nombres de los equipos, desde cualquier dispositivo.</p>
+<div id="status" class="notice" role="status" aria-live="polite">Comprobando el acceso seguro…</div>
+<section id="activation" class="panel narrow" hidden aria-labelledby="activationTitle"><h2 id="activationTitle">Configura tu primer acceso</h2><p>Desde tu cuenta principal podrás gestionar hasta otros dos administradores.</p>
+<form id="activationForm" method="post" action="#" aria-labelledby="activationTitle"><label for="ownerName">Tu nombre (obligatorio)</label><input id="ownerName" name="name" autocomplete="name" required maxlength="80" value="Raul Cote">
+<label for="ownerPin">Elige tu PIN de 6 cifras (obligatorio)</label><input id="ownerPin" name="pin" type="password" inputmode="numeric" autocomplete="new-password" pattern="[0-9]{6}" minlength="6" maxlength="6" required aria-describedby="pinHelp"><p id="pinHelp" class="small">Evita secuencias fáciles y fechas de nacimiento.</p><div class="actions"><button type="button" class="secondary reveal" data-input="ownerPin" aria-pressed="false">Mostrar PIN</button><button type="submit">Activar mi cuenta principal</button></div></form></section>
+<section id="login" class="panel narrow" hidden aria-labelledby="loginTitle"><h2 id="loginTitle">Entrar con PIN</h2><form id="loginForm" method="post" action="#" aria-labelledby="loginTitle">
+<label for="account">Tu cuenta</label><select id="account" name="username" autocomplete="username" required><option value="1">Administrador principal</option><option value="2">Administrador 2</option><option value="3">Administrador 3</option></select>
+<label for="pin">PIN de 6 cifras (obligatorio)</label><input id="pin" name="password" type="password" inputmode="numeric" autocomplete="current-password" pattern="[0-9]{6}" minlength="6" maxlength="6" required enterkeyhint="go"><div class="actions"><button type="button" class="secondary reveal" data-input="pin" aria-pressed="false">Mostrar PIN</button><button type="submit">Entrar</button></div></form>
+<p class="small">Sesión de una hora, solo en esta pestaña. La cuenta principal puede restablecer los PIN de los demás. Recuperar la cuenta principal requiere una nueva activación privada.</p></section>
+<section id="workspace" hidden><div class="panel sessionbar"><div><strong id="identity"></strong><p id="expiry" class="small"></p></div><div class="actions"><button id="refresh" type="button" class="secondary">Actualizar partidos</button><button id="logout" type="button">Cerrar sesión</button></div></div>
+<nav class="tabs" aria-label="Apartados de administración"><button type="button" data-view="matches" aria-pressed="true">Partidos</button><button type="button" data-view="admins" class="ownerOnly" hidden aria-pressed="false">Administradores</button><button type="button" data-view="history" class="ownerOnly" hidden aria-pressed="false">Historial de cambios</button></nav>
+<section id="matchesView"><div class="week"><button id="prev" type="button" class="secondary" aria-label="Semana anterior">←</button><h2 id="weekLabel"></h2><button id="next" type="button" class="secondary" aria-label="Semana siguiente">→</button></div><div class="filters"><label for="teamFilter">Equipo</label><select id="teamFilter"><option value="">Todos los equipos</option></select><p id="counter" class="small"></p></div><div id="cards" class="cards"></div></section>
+<section id="adminsView" class="panel" hidden aria-labelledby="adminsTitle"><h2 id="adminsTitle">Administradores</h2><p>Elige sus PIN o desactiva los accesos 2 y 3. Al guardar se cierran las sesiones de la cuenta modificada.</p><div id="adminForms"></div></section>
+<section id="historyView" class="panel" hidden aria-labelledby="historyTitle"><h2 id="historyTitle">Historial de cambios</h2><p class="small">Últimas 100 operaciones.</p><div id="history"></div></section></section>
+<noscript><p class="notice">Activa JavaScript para usar este panel seguro.</p></noscript></main><footer>Creado y diseñado por Raul Cote</footer></body></html>
